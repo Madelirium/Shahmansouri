@@ -72,6 +72,89 @@ const quickResetButton = document.querySelector("[data-quick-reset]");
 const quickResultsCount = document.querySelector("[data-quick-results-count]");
 
 let catalogProducts = [];
+let catalogClassificationOptions = {};
+let catalogClassificationPairs = [];
+let catalogUnmatchedUrlFilters = { categories: [], subcategories: [] };
+
+function readClassificationPairs(params) {
+    return params.getAll("classification").map(value => {
+        try {
+            const pair = JSON.parse(value);
+            return Array.isArray(pair) && pair.length === 2 && pair.every(item => typeof item === "string" && item.trim()) ? pair.map(item => item.trim()) : null;
+        } catch (_error) { return null; }
+    }).filter(Boolean);
+}
+
+function getProductAssignments(product) {
+    const classification = ProductClassification.readClassification(product, catalogClassificationOptions);
+    return classification.categoryAssignments.map(assignment => ({
+        canonicalCategory: assignment.category,
+        canonicalSubcategories: assignment.subcategories,
+        category: isEnglishCatalog ? assignment.categoryEn || assignment.category : assignment.category,
+        subcategories: assignment.subcategories.map((value, index) => isEnglishCatalog ? assignment.subcategoriesEn?.[index] || value : value)
+    }));
+}
+
+function assignmentHasCategory(assignment, value) {
+    return assignment.canonicalCategory === value || assignment.category === value;
+}
+
+function assignmentHasSubtype(assignment, value) {
+    return assignment.subcategories.some((label, index) => label === value || assignment.canonicalSubcategories[index] === value);
+}
+
+function getClassificationCategoryLabel(value) {
+    for (const product of catalogProducts) {
+        const assignment = getProductAssignments(product).find(item => item.canonicalCategory === value);
+        if (assignment) return assignment.category;
+    }
+    return isEnglishCatalog ? catalogClassificationOptions.categoryLabelsEn?.[value] || translateCategory(value) : value;
+}
+
+function getClassificationPairLabel(pair) {
+    const [category, subtype] = pair;
+    for (const product of catalogProducts) {
+        for (const assignment of getProductAssignments(product)) {
+            if (!assignmentHasCategory(assignment, category)) continue;
+            const index = assignment.subcategories.findIndex((label, index) => label === subtype || assignment.canonicalSubcategories[index] === subtype);
+            if (index >= 0) return `${assignment.category} → ${assignment.subcategories[index]}`;
+        }
+    }
+    const label = isEnglishCatalog ? catalogClassificationOptions.subcategoryLabelsEnByCategory?.[category]?.[subtype]
+        || catalogClassificationOptions.subcategoryLabelsEn?.[subtype] || subtype : subtype;
+    return `${getClassificationCategoryLabel(category)} → ${label}`;
+}
+
+function getCanonicalClassificationPair(category, subtype = "") {
+    for (const product of catalogProducts) {
+        for (const assignment of getProductAssignments(product)) {
+            if (!assignmentHasCategory(assignment, category)) continue;
+            if (!subtype) return [assignment.canonicalCategory, ""];
+            const index = assignment.subcategories.findIndex((label, index) => label === subtype || assignment.canonicalSubcategories[index] === subtype);
+            if (index >= 0) return [assignment.canonicalCategory, assignment.canonicalSubcategories[index]];
+        }
+    }
+    return [category, subtype];
+}
+
+function classificationSelectionMatches(category, subtype, selectedCategory, selectedSubtype = "") {
+    return catalogProducts.some(product => getProductAssignments(product).some(assignment =>
+        assignment.category === category && assignmentHasCategory(assignment, selectedCategory)
+        && (!selectedSubtype || assignment.subcategories.some((label, index) => label === subtype
+            && (label === selectedSubtype || assignment.canonicalSubcategories[index] === selectedSubtype)))));
+}
+
+function matchesClassification(product, filters) {
+    const assignments = getProductAssignments(product);
+    const pairs = filters.classificationPairs || [];
+    const legacyCategories = filters.categories || [];
+    const legacySubcategories = filters.subcategories || [];
+    const legacyMatch = (!legacyCategories.length && !legacySubcategories.length) || assignments.some(assignment =>
+        (!legacyCategories.length || legacyCategories.some(value => assignmentHasCategory(assignment, value)))
+        && (!legacySubcategories.length || legacySubcategories.some(value => assignmentHasSubtype(assignment, value))));
+    return legacyMatch && (!pairs.length || pairs.some(([category, subtype]) => assignments.some(assignment =>
+        assignmentHasCategory(assignment, category) && assignmentHasSubtype(assignment, subtype))));
+}
 let maxWidth = 0;
 let maxLength = 0;
 let minimumWidth = null;
@@ -288,25 +371,29 @@ function applyInitialFiltersFromUrl() {
 
     const params = new URLSearchParams(window.location.search);
     const initialSearch = getInitialSearchFromUrl();
+    catalogClassificationPairs = readClassificationPairs(params);
     if (initialSearch) {
         searchInput.value = initialSearch;
     }
 
     const checkRequestedValues = (container, inputName, values) => {
-        if (!container || !values.length) return;
+        if (!container || !values.length) return values;
         const requestedValues = values.map(normalizeText);
+        const recognized = new Set();
         container.querySelectorAll(`input[name='${inputName}']`).forEach((input) => {
             if (input instanceof HTMLInputElement) {
                 input.checked = requestedValues.includes(normalizeText(input.value));
+                if (input.checked) recognized.add(normalizeText(input.value));
             }
         });
+        return values.filter(value => value.trim() && !recognized.has(normalizeText(value)));
     };
 
-    checkRequestedValues(categoryOptions, "categories", [
+    catalogUnmatchedUrlFilters.categories = checkRequestedValues(categoryOptions, "categories", [
         ...params.getAll("category"),
         ...params.getAll("categories")
     ]);
-    checkRequestedValues(subcategoryOptions, "subcategories", [
+    catalogUnmatchedUrlFilters.subcategories = checkRequestedValues(subcategoryOptions, "subcategories", [
         ...params.getAll("subcategory"),
         ...params.getAll("subcategories")
     ]);
@@ -349,13 +436,14 @@ function syncCatalogUrl(filters) {
 
     const url = new URL(window.location.href);
     [
-        "search", "q", "tag", "category", "categories", "subcategory", "subcategories",
+        "search", "q", "tag", "category", "categories", "subcategory", "subcategories", "classification",
         "lengthMin", "lengthMax", "widthMin", "widthMax", "unit", "sort"
     ].forEach((name) => url.searchParams.delete(name));
 
     if (filters.search) url.searchParams.set("search", filters.search);
     filters.categories.forEach((value) => url.searchParams.append("category", value));
     filters.subcategories.forEach((value) => url.searchParams.append("subcategory", value));
+    (filters.classificationPairs || []).forEach(pair => url.searchParams.append("classification", JSON.stringify(pair)));
     if (filters.lengthMinimum !== null) url.searchParams.set("lengthMin", String(filters.lengthMinimum));
     if (filters.lengthTarget !== null) url.searchParams.set("lengthMax", String(filters.lengthTarget));
     if (filters.widthMinimum !== null) url.searchParams.set("widthMin", String(filters.widthMinimum));
@@ -385,20 +473,7 @@ function getProductCategoryValue(product) {
 }
 
 function getProductCategoryValues(product) {
-    const rawCategories = isEnglishCatalog
-        ? (Array.isArray(product.categoriesEn) && product.categoriesEn.length ? product.categoriesEn : [product.categoryEn])
-        : (Array.isArray(product.categories) && product.categories.length ? product.categories : [product.category]);
-
-    const normalizedCategories = rawCategories
-        .map((category) => String(category || "").trim())
-        .filter(Boolean);
-
-    if (normalizedCategories.length) {
-        return Array.from(new Set(normalizedCategories));
-    }
-
-    const fallbackCategory = getProductCategoryValue(product);
-    return fallbackCategory ? [fallbackCategory] : [];
+    return Array.from(new Set(getProductAssignments(product).map(assignment => assignment.category)));
 }
 
 function getProductMaterialLabels(product) {
@@ -424,28 +499,101 @@ function getProductMaterialLabels(product) {
 function createFilterCheckbox(name, value, label) {
     return `
         <label class="filters-check">
-            <input type="checkbox" name="${name}" value="${value}" data-track="click_catalog_filter" data-filter-name="${name}" data-filter-value="${value}">
-            <span>${label}</span>
+            <input type="checkbox" name="${escapeCatalogHtml(name)}" value="${escapeCatalogHtml(value)}" data-track="click_catalog_filter" data-filter-name="${escapeCatalogHtml(name)}" data-filter-value="${escapeCatalogHtml(value)}">
+            <span>${escapeCatalogHtml(label)}</span>
         </label>
     `;
 }
 
+function escapeCatalogHtml(value) {
+    return String(value).replace(/[&<>"']/g, character => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[character]);
+}
+
+function readCatalogNavigation(options = {}) {
+    const fallback = { version: 1, categories: {} };
+    const config = options?.catalogNavigation;
+    if (config === undefined) return fallback;
+    const object = value => value !== null && typeof value === "object" && !Array.isArray(value);
+    if (!object(config) || ![1, 2].includes(config.version) || !object(config.categories)) return fallback;
+    if (config.version === 2) {
+        if (!Array.isArray(config.macros)) return fallback;
+        const ids = new Set();
+        for (const macro of config.macros) {
+            if (!object(macro) || typeof macro.id !== "string" || !macro.id.trim() || ids.has(macro.id)
+                || ![macro.nameIt, macro.nameEn].every(value => typeof value === "string" && value.trim())
+                || typeof macro.showEntry !== "boolean" || typeof macro.showFilter !== "boolean") return fallback;
+            ids.add(macro.id);
+        }
+        for (const record of Object.values(config.categories)) if (!object(record) || !(record.macroId === null || ids.has(record.macroId))) return fallback;
+    }
+    for (const [name, record] of Object.entries(config.categories)) {
+        if (!name.trim() || !object(record) || (record.group !== undefined && !["rug", "nomad", "craft", "none"].includes(record.group))) return fallback;
+        if (["showEntry", "showFilter"].some(key => record[key] !== undefined && typeof record[key] !== "boolean")) return fallback;
+        if (record.subcategories !== undefined) {
+            if (!object(record.subcategories)) return fallback;
+            for (const [subtype, settings] of Object.entries(record.subcategories)) {
+                if (!subtype.trim() || !object(settings) || ["showEntry", "showFilter"].some(key => settings[key] !== undefined && typeof settings[key] !== "boolean")) return fallback;
+            }
+        }
+    }
+    return config;
+}
+
+function catalogNavigationCategory(category, navigation) {
+    const defaults = category === "Tappeti" ? "rug" : category === "Nomadici" ? "nomad"
+        : ["Maiolica", "Khatam", "Papier-mâché", "Miniatura", "Cesellatura"].includes(category) ? "craft" : "none";
+    const record = navigation.categories[category] || {};
+    if (navigation.version === 2) {
+        const macroId = record.macroId || null;
+        const macro = navigation.macros.find(item => item.id === macroId);
+        return { group: macroId, macroId, showEntry: (record.showEntry ?? (macroId !== null)) && (!macro || macro.showEntry),
+            showFilter: (record.showFilter ?? true) && (!macro || macro.showFilter) };
+    }
+    const group = record.group === undefined ? defaults : record.group;
+    return { group, showEntry: group !== "none" && (record.showEntry === undefined ? true : record.showEntry),
+        showFilter: record.showFilter === undefined ? true : record.showFilter };
+}
+
+function catalogNavigationSubcategory(category, subtype, navigation) {
+    const record = navigation.categories[category]?.subcategories?.[subtype] || {};
+    return { showEntry: record.showEntry === undefined ? true : record.showEntry,
+        showFilter: record.showFilter === undefined ? true : record.showFilter };
+}
+
+function sortCatalogNavigation(values, order, historical = []) {
+    const explicit = Array.isArray(order) ? order.filter(value => typeof value === "string") : [];
+    const priority = value => explicit.includes(value) ? explicit.indexOf(value) : explicit.length + (historical.includes(value) ? historical.indexOf(value) : historical.length);
+    return [...new Set(values)].sort((left, right) => priority(left) - priority(right) || left.localeCompare(right, "it"));
+}
+
 function getUniqueCategories(products) {
-    return Array.from(new Set(
-        products.flatMap((product) => getProductCategoryValues(product))
-    )).sort((left, right) => left.localeCompare(right, catalogI18n.locale));
+    const navigation = readCatalogNavigation(catalogClassificationOptions);
+    const assignments = products.flatMap(getProductAssignments).filter(assignment => catalogNavigationCategory(assignment.canonicalCategory, navigation).showFilter);
+    const keys = sortCatalogNavigation(assignments.map(assignment => assignment.canonicalCategory), catalogClassificationOptions.categoryOrder, ["Tappeti"]);
+    return [...new Set(keys.flatMap(key => assignments.filter(assignment => assignment.canonicalCategory === key).map(assignment => assignment.category)))];
 }
 
-function getProductSubcategories(product) {
-    const values = isEnglishCatalog && Array.isArray(product.subcategoriesEn) && product.subcategoriesEn.length
-        ? product.subcategoriesEn
-        : product.subcategories;
-    return (Array.isArray(values) ? values : []).map((item) => String(item || "").trim()).filter(Boolean);
+function getProductSubcategories(product, category = "") {
+    return Array.from(new Set(getProductAssignments(product).filter(assignment => !category || assignmentHasCategory(assignment, category))
+        .flatMap(assignment => assignment.subcategories)));
 }
 
-function getUniqueSubcategories(products) {
-    return Array.from(new Set(products.flatMap(getProductSubcategories)))
-        .sort((left, right) => left.localeCompare(right, catalogI18n.locale));
+function getUniqueSubcategories(products, category = "") {
+    const navigation = readCatalogNavigation(catalogClassificationOptions);
+    const assignments = products.flatMap(getProductAssignments).filter(assignment => (!category || assignmentHasCategory(assignment, category))
+        && catalogNavigationCategory(assignment.canonicalCategory, navigation).showFilter);
+    const categoryKeys = sortCatalogNavigation(assignments.map(assignment => assignment.canonicalCategory), catalogClassificationOptions.categoryOrder, ["Tappeti"]);
+    const labels = [];
+    for (const key of categoryKeys) {
+        const rows = assignments.filter(assignment => assignment.canonicalCategory === key);
+        const subtypeKeys = sortCatalogNavigation(rows.flatMap(assignment => assignment.canonicalSubcategories)
+            .filter(subtype => catalogNavigationSubcategory(key, subtype, navigation).showFilter), catalogClassificationOptions.subcategoryOrderByCategory?.[key]);
+        for (const subtype of subtypeKeys) for (const assignment of rows) {
+            const index = assignment.canonicalSubcategories.indexOf(subtype);
+            if (index >= 0 && !labels.includes(assignment.subcategories[index])) labels.push(assignment.subcategories[index]);
+        }
+    }
+    return labels;
 }
 
 function extractMaterialTokens(materialValue) {
@@ -550,6 +698,8 @@ function buildTypeTree(host, mobile) {
         all.dataset.typeCategory = "";
         all.dataset.typeSubtype = "";
         all.addEventListener("click", () => {
+            catalogClassificationPairs = [];
+            catalogUnmatchedUrlFilters = { categories: [], subcategories: [] };
             setQuickCheckboxFilter("categories", "");
             setQuickCheckboxFilter("subcategories", "");
             renderCatalog();
@@ -557,12 +707,28 @@ function buildTypeTree(host, mobile) {
         });
         host.append(all);
     }
-    getUniqueCategories(catalogProducts).forEach((category, index) => {
+    const navigation=readCatalogNavigation(catalogClassificationOptions);
+    const treeCategories=getUniqueCategories(catalogProducts);
+    const macroHosts=new Map();
+    if(navigation.version===2)for(const macro of navigation.macros.filter(item=>item.showFilter)){
+        const labels=treeCategories.filter(category=>catalogNavigationCategory(getCanonicalClassificationPair(category)[0],navigation).macroId===macro.id);
+        if(!labels.length)continue;
+        const details=document.createElement('details');details.className='catalog-macro-group';
+        const summary=document.createElement('summary');summary.textContent=isEnglishCatalog?macro.nameEn:macro.nameIt;
+        const all=document.createElement('button');all.type='button';all.textContent=isEnglishCatalog?'All':'Tutti';all.className='type-tree-all';
+        all.addEventListener('click',()=>{catalogClassificationPairs=[];catalogUnmatchedUrlFilters={categories:[...new Set(labels.map(label=>getCanonicalClassificationPair(label)[0]))],subcategories:[]};setQuickCheckboxFilter('categories','');setQuickCheckboxFilter('subcategories','');renderCatalog();if(mobile)closeMobileTypeDropdown(host);else setQuickCategoryOpen(false);});
+        const content=document.createElement('div');details.append(summary,all,content);host.append(details);macroHosts.set(macro.id,content);
+    }
+    treeCategories.forEach((category, index) => {
         const row = document.createElement("div");
         row.className = "type-tree-row";
         const choose = (subtype = "") => {
-            setQuickCheckboxFilter("categories", category);
-            setQuickCheckboxFilter("subcategories", subtype);
+            catalogUnmatchedUrlFilters = { categories: [], subcategories: [] };
+            const pair = getCanonicalClassificationPair(category, subtype);
+            catalogClassificationPairs = subtype ? [pair] : [];
+            if (!subtype) catalogUnmatchedUrlFilters.categories = [pair[0]];
+            setQuickCheckboxFilter("categories", "");
+            setQuickCheckboxFilter("subcategories", "");
             if (quickCategorySelect) quickCategorySelect.value = category;
             renderCatalog();
             if (!mobile) setQuickCategoryOpen(false);
@@ -580,7 +746,7 @@ function buildTypeTree(host, mobile) {
             }
         });
         row.append(name);
-        const subtypes = getUniqueSubcategories(catalogProducts.filter((product) => getProductCategoryValues(product).includes(category)));
+        const subtypes = getUniqueSubcategories(catalogProducts, category);
         if (subtypes.length) {
             const arrow = document.createElement("button");
             arrow.type = "button";
@@ -636,7 +802,8 @@ function buildTypeTree(host, mobile) {
             });
             row.append(arrow, panel);
         }
-        host.append(row);
+        const macroId=navigation.version===2?catalogNavigationCategory(getCanonicalClassificationPair(category)[0],navigation).macroId:null;
+        (macroHosts.get(macroId)||host).append(row);
     });
 }
 
@@ -780,6 +947,7 @@ function getFormState() {
             search: "",
             categories: [],
             subcategories: [],
+            classificationPairs: [],
             materials: [],
             widthMinimum: null,
             lengthMinimum: null,
@@ -791,8 +959,9 @@ function getFormState() {
     const formData = new FormData(catalogForm);
     return {
         search: normalizeText(String(formData.get("search") || "")),
-        categories: formData.getAll("categories").map((value) => String(value)),
-        subcategories: formData.getAll("subcategories").map((value) => String(value)),
+        categories: [...formData.getAll("categories").map((value) => String(value)), ...catalogUnmatchedUrlFilters.categories],
+        subcategories: [...formData.getAll("subcategories").map((value) => String(value)), ...catalogUnmatchedUrlFilters.subcategories],
+        classificationPairs: catalogClassificationPairs.map(pair => [...pair]),
         materials: [],
         widthMinimum: minimumWidth,
         lengthMinimum: minimumLength,
@@ -837,6 +1006,7 @@ function matchesSearch(product, query) {
         ...(Array.isArray(product.categoriesEn) ? product.categoriesEn : []),
         ...(Array.isArray(product.subcategories) ? product.subcategories : []),
         ...(Array.isArray(product.subcategoriesEn) ? product.subcategoriesEn : []),
+        ...(Array.isArray(product.unresolvedSubcategories) ? product.unresolvedSubcategories : []),
         product.material,
         product.materialEn,
         product.origin,
@@ -862,11 +1032,9 @@ function matchesMaterials(product, selectedMaterials) {
 function filterProducts(filters) {
     return catalogProducts.filter((product) => {
         const languageMatch = !isEnglishCatalog || product.hasEnglish;
-        const productCategories = getProductCategoryValues(product);
         return languageMatch
             && matchesSearch(product, filters.search)
-            && (!filters.categories.length || filters.categories.some((category) => productCategories.includes(category)))
-            && (!filters.subcategories.length || filters.subcategories.some((subcategory) => getProductSubcategories(product).includes(subcategory)))
+            && matchesClassification(product, filters)
             && matchesDimensions(product, filters);
     });
 }
@@ -1119,12 +1287,13 @@ function renderActiveFilters(filters) {
     }
 
     filters.categories.forEach((category) => {
-        chips.push(translateCategory(category));
+        chips.push(getClassificationCategoryLabel(category));
     });
 
     filters.subcategories.forEach((subcategory) => {
         chips.push(subcategory);
     });
+    (filters.classificationPairs || []).forEach(pair => chips.push(getClassificationPairLabel(pair)));
 
     if (filters.widthTarget !== null) {
         chips.push(`${catalogI18n.labels.widthDesired}: ${displayMeasure(filters.widthTarget)}`);
@@ -1143,7 +1312,7 @@ function renderActiveFilters(filters) {
     }
 
     activeFilters.innerHTML = chips.length
-        ? `${chips.map((chip) => `<span class="filter-chip">${chip}</span>`).join("")}
+        ? `${chips.map((chip) => `<span class="filter-chip">${escapeCatalogHtml(chip)}</span>`).join("")}
            <button type="button" class="active-filters__reset" data-active-reset-filters data-track="click_clear_filters">${catalogI18n.labels.clearFilters}</button>`
         : "";
 }
@@ -1168,8 +1337,11 @@ function syncQuickFilters(filters) {
     }
 
     if (quickCategorySelect instanceof HTMLSelectElement) {
-        quickCategorySelect.value = filters.categories.length === 1 ? filters.categories[0] : "";
+        quickCategorySelect.value = filters.categories.length === 1 ? getClassificationCategoryLabel(filters.categories[0]) : "";
         syncQuickCategoryControl(quickCategorySelect.value);
+        if (quickCategoryToggle && (filters.classificationPairs || []).length) {
+            quickCategoryToggle.textContent = filters.classificationPairs.map(pair => getClassificationPairLabel(pair)).join(" · ");
+        }
     }
 
     if (quickMaterialSelect instanceof HTMLSelectElement) {
@@ -1223,7 +1395,14 @@ function updateFromQuickFilters() {
         searchInput.value = quickSearchInput.value;
     }
 
-    setQuickCheckboxFilter("categories", quickCategorySelect instanceof HTMLSelectElement ? quickCategorySelect.value : "");
+    const preserveCanonicalCategory = quickCategorySelect instanceof HTMLSelectElement
+        && catalogUnmatchedUrlFilters.categories.length === 1
+        && getClassificationCategoryLabel(catalogUnmatchedUrlFilters.categories[0]) === quickCategorySelect.value;
+    if (quickCategorySelect instanceof HTMLSelectElement && quickCategorySelect.value && !preserveCanonicalCategory) {
+        catalogClassificationPairs = [];
+        catalogUnmatchedUrlFilters = { categories: [], subcategories: [] };
+    }
+    if (!preserveCanonicalCategory) setQuickCheckboxFilter("categories", quickCategorySelect instanceof HTMLSelectElement ? quickCategorySelect.value : "");
     if (quickMaterialSelect instanceof HTMLSelectElement) {
         setQuickCheckboxFilter("materials", quickMaterialSelect.value);
     }
@@ -1260,6 +1439,8 @@ function getCatalogWhatsappUrl() {
 }
 
 function resetCatalogFilters() {
+    catalogClassificationPairs = [];
+    catalogUnmatchedUrlFilters = { categories: [], subcategories: [] };
     if (catalogForm) {
         catalogForm.reset();
 
@@ -1429,8 +1610,9 @@ function renderCatalog(preserveVisibleCount = false) {
             typeSummary.replaceChildren(label);
         }
         selection.textContent = [
-            ...filters.categories.map(translateCategory),
-            ...filters.subcategories
+            ...filters.categories.map(getClassificationCategoryLabel),
+            ...filters.subcategories,
+            ...(filters.classificationPairs || []).map(pair => getClassificationPairLabel(pair))
         ].join(" · ") || (isEnglishCatalog ? "All types" : "Tutte le tipologie");
     }
     syncCatalogUrl(filters);
@@ -1440,12 +1622,14 @@ function renderCatalog(preserveVisibleCount = false) {
     });
     document.querySelectorAll("[data-mobile-type-tree] [data-type-category]").forEach((button) => {
         const categorySelected = button.dataset.typeCategory
-            ? filters.categories.includes(button.dataset.typeCategory)
-            : filters.categories.length === 0;
+            ? filters.categories.some(value => classificationSelectionMatches(button.dataset.typeCategory, "", value))
+            : filters.categories.length === 0 && !(filters.classificationPairs || []).length;
         const subtypeSelected = button.hasAttribute("data-type-subtype")
-            ? (button.dataset.typeSubtype ? filters.subcategories.includes(button.dataset.typeSubtype) : filters.subcategories.length === 0)
+            ? (button.dataset.typeSubtype ? filters.subcategories.some(value => classificationSelectionMatches(button.dataset.typeCategory, button.dataset.typeSubtype, button.dataset.typeCategory, value)) : filters.subcategories.length === 0)
             : true;
-        button.setAttribute("aria-pressed", String(categorySelected && subtypeSelected));
+        const pairSelected = (filters.classificationPairs || []).some(([category, subtype]) =>
+            classificationSelectionMatches(button.dataset.typeCategory, button.dataset.typeSubtype || "", category, button.dataset.typeSubtype ? subtype : ""));
+        button.setAttribute("aria-pressed", String(pairSelected || (categorySelected && subtypeSelected)));
     });
     if (!preserveVisibleCount) {
         visibleProductCount = CATALOG_PAGE_SIZE;
@@ -1700,6 +1884,11 @@ if (catalogForm) {
     catalogForm.addEventListener("input", (event) => {
         requestCatalogResultsScroll();
         const target = event.target;
+
+        if (target?.name === "categories" || target?.name === "subcategories") {
+            catalogClassificationPairs = [];
+            catalogUnmatchedUrlFilters[target.name] = [];
+        }
 
         if (target instanceof HTMLInputElement && target.type === "range") {
             if (target === widthRange) {
@@ -2127,7 +2316,14 @@ async function loadCatalogProducts() {
         throw new Error("Impossibile caricare il catalogo prodotti.");
     }
 
-    catalogProducts = await response.json();
+    const products = await response.json();
+    if (!Array.isArray(products)) throw new Error("Formato catalogo non valido.");
+    try {
+        const optionsResponse = await fetch("catalog-options.json", { cache: "no-store" });
+        const options = optionsResponse.ok ? await optionsResponse.json() : {};
+        catalogClassificationOptions = options && typeof options === "object" && !Array.isArray(options) ? options : {};
+    } catch (_error) { catalogClassificationOptions = {}; }
+    catalogProducts = products.map(product => ProductClassification.projectClassification(product, catalogClassificationOptions));
     maxWidth = Math.max(...catalogProducts.map((product) => product.widthCm), 0);
     maxLength = Math.max(...catalogProducts.map((product) => product.lengthCm), 0);
     renderDynamicFilterOptions();

@@ -1,9 +1,9 @@
 [
   {
     "id": "tappeto-persiano-bakhtiari-medaglione",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-bakhtiari-medaglione",
     "title": "Baktiari",
@@ -20,10 +20,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "materials": [
       "Trama E Ordito Di Cotone",
@@ -86,13 +88,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-burujerd-all-over",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-burujerd-all-over",
     "title": "Burujerd",
@@ -109,10 +128,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "materials": [
       "Trama E Ordito Di Cotone",
@@ -175,13 +196,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-bakhtiari-giardino",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-bakhtiari-giardino",
     "title": "Baktiari",
@@ -198,10 +236,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "materials": [
       "Trama E Ordito Di Cotone",
@@ -264,13 +304,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-qashqai-medaglione",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-qashqai-medaglione",
     "title": "Qashqai",
@@ -287,10 +344,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Antico"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "subcategoriesEn": [
-      "Antique"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "materials": [
       "Trama E Ordito Di Lana",
@@ -353,13 +412,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-bakhtiari-giardino-decorato",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-bakhtiari-giardino-decorato",
     "title": "Baktiari",
@@ -376,10 +452,10 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali"
     ],
     "materials": [
       "Trama E Ordito Di Cotone",
@@ -442,13 +518,28 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-bakhtiari-classico-floreale",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-bakhtiari-classico-floreale",
     "title": "Baktiari",
@@ -465,10 +556,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "materials": [
       "Trama E Ordito Di Cotone",
@@ -531,13 +624,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-malayer-medaglione-tribale",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-malayer-medaglione-tribale",
     "title": "Malayer",
@@ -554,10 +664,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "materials": [
       "Trama E Ordito Di Cotone",
@@ -620,13 +732,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-bakhtiari-doppio-medaglione",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-bakhtiari-doppio-medaglione",
     "title": "Baktiari",
@@ -643,10 +772,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "materials": [
       "Trama E Ordito Di Cotone",
@@ -709,13 +840,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-bijar-medaglione",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-bijar-medaglione",
     "title": "Bijar",
@@ -732,10 +880,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Antico"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "subcategoriesEn": [
-      "Antique"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "materials": [
       "Trama E Ordito Di Lana",
@@ -798,13 +948,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-armanibaf-tribale",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-armanibaf-tribale",
     "title": "ArmaniBaf",
@@ -821,10 +988,10 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali"
     ],
     "materials": [
       "Trama E Ordito Di Cotone",
@@ -887,13 +1054,28 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-hosseinabad-medaglione",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-hosseinabad-medaglione",
     "title": "Hosseinabad",
@@ -910,10 +1092,10 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali"
     ],
     "materials": [
       "Trama E Ordito Di Cotone",
@@ -976,13 +1158,28 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-tafresh-medaglione",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-tafresh-medaglione",
     "title": "Tafresh",
@@ -999,10 +1196,10 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali"
     ],
     "materials": [
       "Trama E Ordito Di Cotone",
@@ -1065,13 +1262,28 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-senneh-geometrico",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-senneh-geometrico",
     "title": "Senneh",
@@ -1088,10 +1300,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "materials": [
       "Trama E Ordito Di Cotone",
@@ -1154,13 +1368,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-senneh-medaglione-compatto",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-senneh-medaglione-compatto",
     "title": "Senneh",
@@ -1177,10 +1408,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "materials": [
       "Trama E Ordito Di Cotone",
@@ -1243,13 +1476,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-senneh-medaglione-contrasto",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-senneh-medaglione-contrasto",
     "title": "Senneh",
@@ -1266,10 +1516,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "materials": [
       "Trama E Ordito Di Cotone",
@@ -1332,13 +1584,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-tabriz-figurativo-uccelli",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-tabriz-figurativo-uccelli",
     "title": "Tabriz",
@@ -1355,10 +1624,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "materials": [
       "Trama E Ordito Di Cotone",
@@ -1421,13 +1692,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-tabriz-fondo-nero-medaglione",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-tabriz-fondo-nero-medaglione",
     "title": "Tabriz",
@@ -1444,10 +1732,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "materials": [
       "Trama E Ordito Di Cotone",
@@ -1504,13 +1794,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-tabriz-rosso-medaglione",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-tabriz-rosso-medaglione",
     "title": "Tabriz",
@@ -1527,10 +1834,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "materials": [
       "Trama E Ordito Di Cotone",
@@ -1593,13 +1902,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-abadeh-figurativo-moschea",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-abadeh-figurativo-moschea",
     "title": "Abadeh",
@@ -1616,10 +1942,10 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali"
     ],
     "materials": [
       "Trama E Ordito Di Cotone",
@@ -1682,13 +2008,28 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-bakhtiari-figurativo-coppia",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-bakhtiari-figurativo-coppia",
     "title": "Baktiari",
@@ -1705,10 +2046,10 @@
       "Rugs"
     ],
     "subcategories": [
-      "Figurativo"
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Figurative"
+      "Persiani e Orientali"
     ],
     "materials": [
       "Trama E Ordito Di Cotone",
@@ -1771,13 +2112,28 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-bakhtiari-giardino-riquadri",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-bakhtiari-giardino-riquadri",
     "title": "Baktiari",
@@ -1794,10 +2150,10 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali"
     ],
     "materials": [
       "Trama E Ordito Di Cotone",
@@ -1860,13 +2216,28 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-turkmeno-bianco",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-turkmeno-bianco",
     "title": "Turkmeno",
@@ -1883,10 +2254,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "materials": [
       "Lana",
@@ -1949,13 +2322,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-sirdjand-136x76",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T13:55:45.006Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-sirdjand-136x76",
     "title": "Sirdjand",
@@ -1972,10 +2362,10 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali"
     ],
     "materials": [
       "Lana",
@@ -2038,13 +2428,28 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-caucasico-baku-210x146",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-caucasico-baku-210x146",
     "title": "Baku",
@@ -2061,10 +2466,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "materials": [
       "Lana",
@@ -2127,13 +2534,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-caucasico-daghistan-antico-264x106",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-caucasico-daghistan-antico-264x106",
     "title": "Daghistan",
@@ -2150,10 +2574,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Antico"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "subcategoriesEn": [
-      "Antique"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "materials": [
       "Lana",
@@ -2216,13 +2642,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-caucasico-derbend-antico-190x123",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-caucasico-derbend-antico-190x123",
     "title": "Derbend",
@@ -2239,10 +2682,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Antico"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "subcategoriesEn": [
-      "Antique"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "materials": [
       "Lana",
@@ -2305,13 +2750,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-isfahan-seta-163x105",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-isfahan-seta-163x105",
     "title": "Isfahan",
@@ -2328,10 +2790,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Fine"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Fine"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "materials": [
       "Trama E Ordito Di Seta",
@@ -2396,13 +2860,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-nain-6la-92x63",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-nain-6la-92x63",
     "title": "Nain 6La",
@@ -2419,10 +2900,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Fine"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Fine"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "materials": [
       "Trama E Ordito Di Cotone",
@@ -2485,13 +2968,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-kum-141x71",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-kum-141x71",
     "title": "Qom",
@@ -2508,10 +3008,10 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali"
     ],
     "materials": [
       "Lana",
@@ -2574,13 +3074,28 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "khorjin-bakhtiari-vecchio-sumak",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-11-08T17:05:50.039Z",
+    "updatedAt": "2026-11-28T16:31:05.502Z",
     "reviewedAt": "",
     "slug": "khorjin-bakhtiari-vecchio-sumak",
     "title": "Khorjin",
@@ -2588,19 +3103,19 @@
     "hasEnglish": true,
     "slugEn": "vintage-bakhtiari-sumak-khorjin",
     "titleEn": "Khorjin",
-    "category": "Tappeti",
+    "category": "Etnici",
     "categories": [
-      "Tappeti"
+      "Etnici"
     ],
-    "categoryEn": "Rugs",
+    "categoryEn": "Etnici",
     "categoriesEn": [
-      "Rugs"
+      "Etnici"
     ],
     "subcategories": [
-      "Kilim"
+      "Khorjin"
     ],
     "subcategoriesEn": [
-      "Kilim"
+      "Khorjin"
     ],
     "materials": [
       "Lana"
@@ -2665,13 +3180,28 @@
     "watermarkPositions": [
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Etnici",
+        "subcategories": [
+          "Khorjin"
+        ],
+        "categoryEn": "Etnici",
+        "subcategoriesEn": [
+          "Khorjin"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-isfahan-firmato-seta-105x75",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-isfahan-firmato-seta-105x75",
     "title": "Isfahan",
@@ -2688,10 +3218,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Fine"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Fine"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "materials": [
       "Trama E Ordito Di Seta",
@@ -2757,13 +3289,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-isfahan-firmato-seta-130x85",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-isfahan-firmato-seta-130x85",
     "title": "Isfahan",
@@ -2780,10 +3329,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Fine"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Fine"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "materials": [
       "Trama E Ordito Di Seta",
@@ -2849,13 +3400,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "baluc-turkmeno-80x37-1",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-15T08:17:05.724Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "baluc-turkmeno-80x37-1",
     "title": "Baluc Turkmeno",
@@ -2872,10 +3440,10 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali"
     ],
     "materials": [],
     "material": "",
@@ -2934,13 +3502,28 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "beluci-turkmeno-73x54",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-15T08:17:05.724Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "beluci-turkmeno-73x54",
     "title": "Beluci Turkmeno",
@@ -2957,10 +3540,10 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali"
     ],
     "materials": [],
     "material": "",
@@ -3019,13 +3602,28 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "baluc-turkmeno-56x51",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-15T08:17:05.724Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "baluc-turkmeno-56x51",
     "title": "Baluc Turkmeno",
@@ -3042,10 +3640,10 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali"
     ],
     "materials": [],
     "material": "",
@@ -3104,13 +3702,28 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "turkmeno-67x65",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-15T08:17:05.724Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "turkmeno-67x65",
     "title": "Turkmeno",
@@ -3127,10 +3740,10 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali"
     ],
     "materials": [],
     "material": "",
@@ -3189,13 +3802,28 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "turkmeno-67x61",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-15T08:17:05.724Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "turkmeno-67x61",
     "title": "Turkmeno",
@@ -3212,10 +3840,10 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali"
     ],
     "materials": [],
     "material": "",
@@ -3274,13 +3902,28 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "turkmeno-78x70",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-15T08:17:05.724Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "turkmeno-78x70",
     "title": "Turkmeno",
@@ -3297,10 +3940,10 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali"
     ],
     "materials": [],
     "material": "",
@@ -3359,13 +4002,28 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "turkmeno-73x68",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-15T08:17:05.724Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "turkmeno-73x68",
     "title": "Turkmeno",
@@ -3382,10 +4040,10 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali"
     ],
     "materials": [],
     "material": "",
@@ -3444,13 +4102,28 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "turkmeno-102x53",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-15T08:17:05.724Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "turkmeno-102x53",
     "title": "Turkmeno",
@@ -3467,10 +4140,10 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali"
     ],
     "materials": [],
     "material": "",
@@ -3529,13 +4202,28 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "kilim-74x57",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-15T08:17:05.724Z",
+    "updatedAt": "2026-11-28T16:31:05.502Z",
     "reviewedAt": "",
     "slug": "kilim-74x57",
     "title": "Kilim",
@@ -3545,17 +4233,23 @@
     "titleEn": "Kilim",
     "category": "Tappeti",
     "categories": [
-      "Tappeti"
+      "Tappeti",
+      "Etnici",
+      "Kilim"
     ],
     "categoryEn": "Rugs",
     "categoriesEn": [
-      "Rugs"
+      "Rugs",
+      "Etnici",
+      "Kilim"
     ],
     "subcategories": [
-      "Kilim"
+      "Persiani e Orientali",
+      "Kilim & Etnici"
     ],
     "subcategoriesEn": [
-      "Kilim"
+      "Persiani e Orientali",
+      "Kilim & Etnici"
     ],
     "materials": [],
     "material": "",
@@ -3614,13 +4308,44 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali"
+        ]
+      },
+      {
+        "category": "Etnici",
+        "subcategories": [
+          "Kilim & Etnici"
+        ],
+        "categoryEn": "Etnici",
+        "subcategoriesEn": [
+          "Kilim & Etnici"
+        ]
+      },
+      {
+        "category": "Kilim",
+        "subcategories": [],
+        "categoryEn": "Kilim",
+        "subcategoriesEn": []
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "saruk-75x54",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-15T07:59:06.810Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "saruk-75x54",
     "title": "Saruk",
@@ -3637,10 +4362,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "materials": [],
     "material": "",
@@ -3701,13 +4428,30 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "goltok-100x87",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-15T07:58:27.030Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "goltok-100x87",
     "title": "Goltok",
@@ -3724,10 +4468,10 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali"
     ],
     "materials": [],
     "material": "",
@@ -3788,13 +4532,28 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "karabag-227x93",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-15T07:57:59.334Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "karabag-227x93",
     "title": "Karabag",
@@ -3811,10 +4570,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "materials": [],
     "material": "",
@@ -3875,13 +4636,30 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "saruk-75x59",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-15T07:57:05.614Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "saruk-75x59",
     "title": "Saruk",
@@ -3898,10 +4676,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "materials": [],
     "material": "",
@@ -3962,13 +4742,30 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "saruk-75x60",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-15T07:48:42.971Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "saruk-75x60",
     "title": "Saruk",
@@ -3985,10 +4782,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "materials": [],
     "material": "",
@@ -4049,13 +4848,30 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "shirwan-132x100",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "shirwan-132x100",
     "title": "Shirwan",
@@ -4072,10 +4888,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Antico"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "subcategoriesEn": [
-      "Antique"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "materials": [],
     "material": "",
@@ -4120,13 +4938,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "senneh-95x70",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-15T07:47:57.128Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "senneh-95x70",
     "title": "Senneh",
@@ -4143,10 +4978,10 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali"
     ],
     "materials": [],
     "material": "",
@@ -4207,13 +5042,28 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "karabag-antico-170x115",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "karabag-antico-170x115",
     "title": "Karabag Antico",
@@ -4230,10 +5080,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "materials": [],
     "material": "",
@@ -4278,13 +5130,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "esfahan-117x63",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-15T07:46:58.832Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "esfahan-117x63",
     "title": "Esfahan",
@@ -4301,10 +5170,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "materials": [],
     "material": "",
@@ -4365,13 +5236,30 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "zigler-89x59",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-15T08:03:39.629Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "zigler-89x59",
     "title": "Zigler",
@@ -4387,8 +5275,12 @@
     "categoriesEn": [
       "Rugs"
     ],
-    "subcategories": [],
-    "subcategoriesEn": [],
+    "subcategories": [
+      "Persiani e Orientali"
+    ],
+    "subcategoriesEn": [
+      "Persiani e Orientali"
+    ],
     "materials": [],
     "material": "",
     "materialsEn": [],
@@ -4448,13 +5340,28 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "saruk-67x63",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-15T07:46:06.353Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "saruk-67x63",
     "title": "Saruk",
@@ -4471,10 +5378,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "materials": [],
     "material": "",
@@ -4535,13 +5444,30 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "shirwan-149x109",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "shirwan-149x109",
     "title": "Shirwan",
@@ -4558,10 +5484,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Antico"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "subcategoriesEn": [
-      "Antique"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "materials": [],
     "material": "",
@@ -4606,7 +5534,24 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "astuccio-khatam-20x5",
@@ -4697,7 +5642,24 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Khatam",
+        "subcategories": [
+          "Astucci",
+          "Miniatura"
+        ],
+        "categoryEn": "Khatam",
+        "subcategoriesEn": [
+          "Cases",
+          "Miniature"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "astuccio-khatam-21x5",
@@ -4788,13 +5750,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Khatam",
+        "subcategories": [
+          "Astucci",
+          "Miniatura"
+        ],
+        "categoryEn": "Khatam",
+        "subcategoriesEn": [
+          "Cases",
+          "Miniature"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "gabbeh-146x105",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-15T07:41:34.214Z",
+    "updatedAt": "2026-11-28T16:31:05.502Z",
     "reviewedAt": "",
     "slug": "gabbeh-146x105",
     "title": "Gabbeh",
@@ -4804,17 +5783,21 @@
     "titleEn": "Gabbeh",
     "category": "Tappeti",
     "categories": [
-      "Tappeti"
+      "Tappeti",
+      "Etnici"
     ],
     "categoryEn": "Rugs",
     "categoriesEn": [
-      "Rugs"
+      "Rugs",
+      "Etnici"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali",
+      "Kilim & Etnici"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali",
+      "Kilim & Etnici"
     ],
     "materials": [],
     "material": "",
@@ -4873,7 +5856,32 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali"
+        ]
+      },
+      {
+        "category": "Etnici",
+        "subcategories": [
+          "Kilim & Etnici"
+        ],
+        "categoryEn": "Etnici",
+        "subcategoriesEn": [
+          "Kilim & Etnici"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "scatola-khatam-17x11",
@@ -4963,13 +5971,28 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Khatam",
+        "subcategories": [
+          "Scatole"
+        ],
+        "categoryEn": "Khatam",
+        "subcategoriesEn": [
+          "Boxes"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "saruk-antico-192x126",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-14T17:27:33.807Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "saruk-antico-192x126",
     "title": "Saruk Antico",
@@ -4986,10 +6009,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Antico"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "subcategoriesEn": [
-      "Antique"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "materials": [],
     "material": "",
@@ -5048,13 +6073,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "malayer-130x107",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-14T17:27:33.807Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "malayer-130x107",
     "title": "Malayer",
@@ -5071,10 +6113,10 @@
       "Rugs"
     ],
     "subcategories": [
-      "Classico"
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Classic"
+      "Persiani e Orientali"
     ],
     "materials": [],
     "material": "",
@@ -5133,7 +6175,22 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "papier-mache-18x3-5",
@@ -5220,7 +6277,18 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Papier-mâché",
+        "subcategories": [],
+        "categoryEn": "Papier-mâché",
+        "subcategoriesEn": []
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "scatola-khatam-11x8",
@@ -5313,7 +6381,22 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Khatam",
+        "subcategories": [
+          "Scatole"
+        ],
+        "categoryEn": "Khatam",
+        "subcategoriesEn": [
+          "Boxes"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "papier-mache-11x7",
@@ -5402,13 +6485,24 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Papier-mâché",
+        "subcategories": [],
+        "categoryEn": "Papier-mâché",
+        "subcategoriesEn": []
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "nain-6la-221x51",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-14T16:08:11.250Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "nain-6la-221x51",
     "title": "Nain 6la",
@@ -5425,10 +6519,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Fine"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Fine"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "materials": [],
     "material": "",
@@ -5489,13 +6585,30 @@
     "gtin": "",
     "mpn": "TAP-002",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "kashkuli-115x81",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-15T08:17:05.724Z",
+    "updatedAt": "2026-11-28T16:31:05.502Z",
     "reviewedAt": "",
     "slug": "kashkuli-115x81",
     "title": "Kashkuli",
@@ -5505,17 +6618,21 @@
     "titleEn": "Kashkuli",
     "category": "Tappeti",
     "categories": [
-      "Tappeti"
+      "Tappeti",
+      "Etnici"
     ],
     "categoryEn": "Rugs",
     "categoriesEn": [
-      "Rugs"
+      "Rugs",
+      "Etnici"
     ],
     "subcategories": [
-      "100% Lana"
+      "Persiani e Orientali",
+      "Kilim & Etnici"
     ],
     "subcategoriesEn": [
-      "100% Wool"
+      "Persiani e Orientali",
+      "Kilim & Etnici"
     ],
     "materials": [],
     "material": "",
@@ -5576,13 +6693,38 @@
     "gtin": "",
     "mpn": "TAP-001",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali"
+        ]
+      },
+      {
+        "category": "Etnici",
+        "subcategories": [
+          "Kilim & Etnici"
+        ],
+        "categoryEn": "Etnici",
+        "subcategoriesEn": [
+          "Kilim & Etnici"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tabriz-197x82",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-14T17:27:33.807Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tabriz-197x82",
     "title": "Tabriz",
@@ -5599,10 +6741,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Fine"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Fine"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "materials": [],
     "material": "",
@@ -5663,13 +6807,30 @@
     "gtin": "",
     "mpn": "",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "saruk-155x105",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-14T17:27:33.807Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "saruk-155x105",
     "title": "Saruk",
@@ -5686,10 +6847,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Fine"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Fine"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "materials": [],
     "material": "",
@@ -5748,7 +6911,24 @@
     "gtin": "",
     "mpn": "TAP-004",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "khatam-11x8",
@@ -5838,7 +7018,22 @@
     "gtin": "",
     "mpn": "KHA-001",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Khatam",
+        "subcategories": [
+          "Miniatura"
+        ],
+        "categoryEn": "Khatam",
+        "subcategoriesEn": [
+          "Miniature"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "khatam-10-5x8",
@@ -5928,13 +7123,28 @@
     "gtin": "",
     "mpn": "KHA-002",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Khatam",
+        "subcategories": [
+          "Miniatura"
+        ],
+        "categoryEn": "Khatam",
+        "subcategoriesEn": [
+          "Miniature"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "isfahan-167x115",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "isfahan-167x115",
     "title": "Isfahan",
@@ -5951,10 +7161,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Fine"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Fine"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "materials": [],
     "material": "",
@@ -6004,13 +7216,30 @@
     "gtin": "",
     "mpn": "TAP-008",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "saruk-200x76",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-14T17:27:33.807Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "saruk-200x76",
     "title": "Saruk",
@@ -6027,10 +7256,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Antico"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "subcategoriesEn": [
-      "Antique"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "materials": [],
     "material": "",
@@ -6091,13 +7322,30 @@
     "gtin": "",
     "mpn": "TAP-005",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "isfahan-165x110",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-14T17:27:33.807Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "isfahan-165x110",
     "title": "Isfahan",
@@ -6114,10 +7362,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Fine"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Fine"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "materials": [],
     "material": "",
@@ -6179,13 +7429,30 @@
     "gtin": "",
     "mpn": "TAP-007",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tabriz-119x71",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tabriz-119x71",
     "title": "Tabriz",
@@ -6202,10 +7469,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "Fine"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "subcategoriesEn": [
-      "Fine"
+      "Fini & Seta",
+      "Persiani e Orientali"
     ],
     "materials": [],
     "material": "",
@@ -6268,7 +7537,24 @@
     "gtin": "",
     "mpn": "TAP-006",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "khatam-20x5",
@@ -6360,7 +7646,24 @@
     "gtin": "",
     "mpn": "KHA-003",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Khatam",
+        "subcategories": [
+          "Astucci",
+          "Miniatura"
+        ],
+        "categoryEn": "Khatam",
+        "subcategoriesEn": [
+          "Cases",
+          "Miniature"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "khatam-21x5",
@@ -6450,7 +7753,24 @@
     "gtin": "",
     "mpn": "KHA-004",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Khatam",
+        "subcategories": [
+          "Astucci",
+          "Miniatura"
+        ],
+        "categoryEn": "Khatam",
+        "subcategoriesEn": [
+          "Cases",
+          "Miniature"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "khatam-20-1x5",
@@ -6541,7 +7861,24 @@
     "gtin": "",
     "mpn": "KHA-008",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Khatam",
+        "subcategories": [
+          "Astucci",
+          "Miniatura"
+        ],
+        "categoryEn": "Khatam",
+        "subcategoriesEn": [
+          "Cases",
+          "Miniature"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "khatam-20-2x5",
@@ -6632,7 +7969,24 @@
     "gtin": "",
     "mpn": "KHA-009",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Khatam",
+        "subcategories": [
+          "Astucci",
+          "Miniatura"
+        ],
+        "categoryEn": "Khatam",
+        "subcategoriesEn": [
+          "Cases",
+          "Miniature"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "khatam-20x5-1",
@@ -6721,7 +8075,24 @@
     "gtin": "",
     "mpn": "KHA-010",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Khatam",
+        "subcategories": [
+          "Astucci",
+          "Miniatura"
+        ],
+        "categoryEn": "Khatam",
+        "subcategoriesEn": [
+          "Cases",
+          "Miniature"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "khatam-21-2x5",
@@ -6810,7 +8181,24 @@
     "gtin": "",
     "mpn": "KHA-011",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Khatam",
+        "subcategories": [
+          "Astucci",
+          "Miniatura"
+        ],
+        "categoryEn": "Khatam",
+        "subcategoriesEn": [
+          "Cases",
+          "Miniature"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "khatam-20x4",
@@ -6899,7 +8287,24 @@
     "gtin": "",
     "mpn": "KHA-012",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Khatam",
+        "subcategories": [
+          "Astucci",
+          "Miniatura"
+        ],
+        "categoryEn": "Khatam",
+        "subcategoriesEn": [
+          "Cases",
+          "Miniature"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "khatam-20x5-3",
@@ -6989,7 +8394,24 @@
     "gtin": "",
     "mpn": "KHA-013",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Khatam",
+        "subcategories": [
+          "Astucci",
+          "Miniatura"
+        ],
+        "categoryEn": "Khatam",
+        "subcategoriesEn": [
+          "Cases",
+          "Miniature"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "khatam-12x8",
@@ -7079,7 +8501,22 @@
     "gtin": "",
     "mpn": "KHA-014",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Khatam",
+        "subcategories": [
+          "Miniatura"
+        ],
+        "categoryEn": "Khatam",
+        "subcategoriesEn": [
+          "Miniature"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "khatam-20x5-astuccio",
@@ -7171,7 +8608,24 @@
     "gtin": "",
     "mpn": "KHA-015",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Khatam",
+        "subcategories": [
+          "Astucci",
+          "Miniatura"
+        ],
+        "categoryEn": "Khatam",
+        "subcategoriesEn": [
+          "Cases",
+          "Miniature"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "khatam-20x8-astuccio",
@@ -7260,7 +8714,24 @@
     "gtin": "",
     "mpn": "KHA-016",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Khatam",
+        "subcategories": [
+          "Astucci",
+          "Miniatura"
+        ],
+        "categoryEn": "Khatam",
+        "subcategoriesEn": [
+          "Cases",
+          "Miniature"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "papier-mache-22x5-astuccio",
@@ -7353,7 +8824,22 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Papier-mâché",
+        "subcategories": [
+          "Miniatura"
+        ],
+        "categoryEn": "Papier-mâché",
+        "subcategoriesEn": [
+          "Miniature"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "papier-mache-miniatura-21x4",
@@ -7442,7 +8928,22 @@
     "gtin": "",
     "mpn": "ART-006",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Papier-mâché",
+        "subcategories": [
+          "Miniatura"
+        ],
+        "categoryEn": "Papier-mâché",
+        "subcategoriesEn": [
+          "Miniature"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "khatam-miniatura-12x8",
@@ -7530,7 +9031,22 @@
     "gtin": "",
     "mpn": "KHA-017",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Khatam",
+        "subcategories": [
+          "Miniatura"
+        ],
+        "categoryEn": "Khatam",
+        "subcategoriesEn": [
+          "Miniature"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "khatam-miniatura-20x5",
@@ -7619,7 +9135,24 @@
     "gtin": "",
     "mpn": "KHA-018",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Khatam",
+        "subcategories": [
+          "Astucci",
+          "Miniatura"
+        ],
+        "categoryEn": "Khatam",
+        "subcategoriesEn": [
+          "Cases",
+          "Miniature"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-uccello-18x11",
@@ -7705,7 +9238,22 @@
     "gtin": "",
     "mpn": "ART-007",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Statua"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Statue"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-cavallo-18x18",
@@ -7791,7 +9339,22 @@
     "gtin": "",
     "mpn": "ART-008",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Statua"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Statue"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-23x16",
@@ -7877,7 +9440,22 @@
     "gtin": "",
     "mpn": "ART-009",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Vaso"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Vase"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-floreale-15x10",
@@ -7963,7 +9541,22 @@
     "gtin": "",
     "mpn": "ART-010",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Vaso"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Vase"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-gatto-21x31",
@@ -8049,7 +9642,22 @@
     "gtin": "",
     "mpn": "ART-011",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Animale"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Animals"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-23x15",
@@ -8135,7 +9743,22 @@
     "gtin": "",
     "mpn": "ART-012",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Statua"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Statue"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-13x8",
@@ -8221,7 +9844,22 @@
     "gtin": "",
     "mpn": "ART-013",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Porta Penne"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Pencil Holders"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-21x12",
@@ -8307,7 +9945,22 @@
     "gtin": "",
     "mpn": "ART-014",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Vaso"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Vase"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-9x9",
@@ -8393,7 +10046,22 @@
     "gtin": "",
     "mpn": "ART-015",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Porta Penne"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Pencil Holders"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-13x9",
@@ -8479,7 +10147,22 @@
     "gtin": "",
     "mpn": "ART-016",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Vaso"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Vase"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-floreale-21x9",
@@ -8565,7 +10248,22 @@
     "gtin": "",
     "mpn": "ART-020",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Vaso"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Vase"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-14x9",
@@ -8651,7 +10349,22 @@
     "gtin": "",
     "mpn": "ART-017",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Porta Penne"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Pencil Holders"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-14x12",
@@ -8737,7 +10450,22 @@
     "gtin": "",
     "mpn": "ART-019",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Vaso"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Vase"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-13x10",
@@ -8823,7 +10551,22 @@
     "gtin": "",
     "mpn": "ART-018",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Vaso"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Vase"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-gatto-35x16",
@@ -8913,7 +10656,22 @@
     "gtin": "",
     "mpn": "ART-021",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Animale"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Animals"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-gatto-35x17",
@@ -9003,7 +10761,22 @@
     "gtin": "",
     "mpn": "ART-022",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Animale"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Animals"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-22x16",
@@ -9093,7 +10866,22 @@
     "gtin": "",
     "mpn": "ART-023",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Vaso"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Vase"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-21x17",
@@ -9183,7 +10971,22 @@
     "gtin": "",
     "mpn": "ART-024",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Vaso"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Vase"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "papier-mache-miniatura-14x9",
@@ -9273,7 +11076,22 @@
     "gtin": "",
     "mpn": "ART-025",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Papier-mâché",
+        "subcategories": [
+          "Miniatura"
+        ],
+        "categoryEn": "Papier-mâché",
+        "subcategoriesEn": [
+          "Miniature"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-31x17",
@@ -9363,7 +11181,22 @@
     "gtin": "",
     "mpn": "ART-026",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Vaso"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Vase"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "papier-mache-15x8",
@@ -9449,7 +11282,18 @@
     "gtin": "",
     "mpn": "ART-027",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Papier-mâché",
+        "subcategories": [],
+        "categoryEn": "Papier-mâché",
+        "subcategoriesEn": []
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "papier-mache-30x5",
@@ -9535,7 +11379,18 @@
     "gtin": "",
     "mpn": "ART-028",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Papier-mâché",
+        "subcategories": [],
+        "categoryEn": "Papier-mâché",
+        "subcategoriesEn": []
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-14x8",
@@ -9625,7 +11480,22 @@
     "gtin": "",
     "mpn": "ART-029",
     "watermarkOpacity": 1,
-    "watermarkPositions": []
+    "watermarkPositions": [],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Porta Penne"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Pencil Holders"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-11x7",
@@ -9725,7 +11595,22 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Porta Penne"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Pencil Holders"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-15x8",
@@ -9825,13 +11710,28 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Animale"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Animals"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "malayer-tappeto-181x129",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "malayer-tappeto-181x129",
     "title": "Malayer",
@@ -9847,8 +11747,14 @@
     "categoriesEn": [
       "Rugs"
     ],
-    "subcategories": [],
-    "subcategoriesEn": [],
+    "subcategories": [
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
+    ],
+    "subcategoriesEn": [
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
+    ],
     "materials": [],
     "material": "",
     "materialsEn": [],
@@ -9919,13 +11825,30 @@
       ],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "afshar-tappeto-170x130",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "afshar-tappeto-170x130",
     "title": "Afshar",
@@ -9941,8 +11864,14 @@
     "categoriesEn": [
       "Rugs"
     ],
-    "subcategories": [],
-    "subcategoriesEn": [],
+    "subcategories": [
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
+    ],
+    "subcategoriesEn": [
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
+    ],
     "materials": [],
     "material": "",
     "materialsEn": [],
@@ -10013,13 +11942,30 @@
       ],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "kordi-100-lana-182x128",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "kordi-100-lana-182x128",
     "title": "Kordi",
@@ -10036,10 +11982,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "100% Lana"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "subcategoriesEn": [
-      "100% Wool"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "materials": [],
     "material": "",
@@ -10111,13 +12059,30 @@
       ],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "kazak-100-lana-192x107",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "kazak-100-lana-192x107",
     "title": "Kazak",
@@ -10134,10 +12099,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "100% Lana"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "subcategoriesEn": [
-      "100% Wool"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "materials": [],
     "material": "",
@@ -10203,13 +12170,30 @@
       ],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-malayer-persiano-floreale-197x101",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-malayer-persiano-floreale-197x101",
     "title": "Malayer",
@@ -10225,8 +12209,14 @@
     "categoriesEn": [
       "Rugs"
     ],
-    "subcategories": [],
-    "subcategoriesEn": [],
+    "subcategories": [
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
+    ],
+    "subcategoriesEn": [
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
+    ],
     "materials": [],
     "material": "",
     "materialsEn": [],
@@ -10297,13 +12287,30 @@
       ],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "kazak-100-lana-198x103",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "kazak-100-lana-198x103",
     "title": "Kazak",
@@ -10320,10 +12327,12 @@
       "Rugs"
     ],
     "subcategories": [
-      "100% Lana"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "subcategoriesEn": [
-      "100% Wool"
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ],
     "materials": [],
     "material": "",
@@ -10395,13 +12404,30 @@
       ],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-josan-persiano-132x80",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-josan-persiano-132x80",
     "title": "Josan",
@@ -10417,8 +12443,14 @@
     "categoriesEn": [
       "Rugs"
     ],
-    "subcategories": [],
-    "subcategoriesEn": [],
+    "subcategories": [
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
+    ],
+    "subcategoriesEn": [
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
+    ],
     "materials": [],
     "material": "",
     "materialsEn": [],
@@ -10489,13 +12521,30 @@
       ],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-senneh-persiano-156x122",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-senneh-persiano-156x122",
     "title": "Senneh",
@@ -10511,8 +12560,14 @@
     "categoriesEn": [
       "Rugs"
     ],
-    "subcategories": [],
-    "subcategoriesEn": [],
+    "subcategories": [
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
+    ],
+    "subcategoriesEn": [
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
+    ],
     "materials": [],
     "material": "",
     "materialsEn": [],
@@ -10583,13 +12638,30 @@
       ],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-persiano-floreale-131x80",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-persiano-floreale-131x80",
     "title": "Koliai",
@@ -10605,8 +12677,14 @@
     "categoriesEn": [
       "Rugs"
     ],
-    "subcategories": [],
-    "subcategoriesEn": [],
+    "subcategories": [
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
+    ],
+    "subcategoriesEn": [
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
+    ],
     "materials": [],
     "material": "",
     "materialsEn": [],
@@ -10677,13 +12755,30 @@
       ],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "senneh-tappeto-persiano-102x66",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "senneh-tappeto-persiano-102x66",
     "title": "Senneh",
@@ -10699,8 +12794,14 @@
     "categoriesEn": [
       "Rugs"
     ],
-    "subcategories": [],
-    "subcategoriesEn": [],
+    "subcategories": [
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
+    ],
+    "subcategoriesEn": [
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
+    ],
     "materials": [],
     "material": "",
     "materialsEn": [],
@@ -10771,13 +12872,30 @@
       ],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "tappeto-turkmeno-125x63",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "tappeto-turkmeno-125x63",
     "title": "Turkmeno",
@@ -10793,8 +12911,12 @@
     "categoriesEn": [
       "Rugs"
     ],
-    "subcategories": [],
-    "subcategoriesEn": [],
+    "subcategories": [
+      "Persiani e Orientali"
+    ],
+    "subcategoriesEn": [
+      "Persiani e Orientali"
+    ],
     "materials": [],
     "material": "",
     "materialsEn": [],
@@ -10865,13 +12987,28 @@
       ],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "cuscino-turkmeno-nomadici-130x75",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-28T16:31:05.502Z",
     "reviewedAt": "",
     "slug": "cuscino-turkmeno-nomadici-130x75",
     "title": "Cuscino Turkmeno",
@@ -10879,13 +13016,13 @@
     "hasEnglish": true,
     "slugEn": "turkmen-cushion-nomadic-130x75-en",
     "titleEn": "Turkmen Cushion",
-    "category": "Nomadici",
+    "category": "Etnici",
     "categories": [
-      "Nomadici"
+      "Etnici"
     ],
-    "categoryEn": "Nomadic",
+    "categoryEn": "Etnici",
     "categoriesEn": [
-      "Nomadic"
+      "Etnici"
     ],
     "subcategories": [],
     "subcategoriesEn": [],
@@ -10964,13 +13101,24 @@
         }
       ],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Etnici",
+        "subcategories": [],
+        "categoryEn": "Etnici",
+        "subcategoriesEn": []
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "varamin-347x224",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-14T17:27:33.807Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "varamin-347x224",
     "title": "Varamin",
@@ -10986,8 +13134,14 @@
     "categoriesEn": [
       "Rugs"
     ],
-    "subcategories": [],
-    "subcategoriesEn": [],
+    "subcategories": [
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
+    ],
+    "subcategoriesEn": [
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
+    ],
     "materials": [],
     "material": "",
     "materialsEn": [],
@@ -11053,13 +13207,30 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "nain-382x225",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-14T17:27:33.807Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "nain-382x225",
     "title": "Nain",
@@ -11075,8 +13246,14 @@
     "categoriesEn": [
       "Rugs"
     ],
-    "subcategories": [],
-    "subcategoriesEn": [],
+    "subcategories": [
+      "Fini & Seta",
+      "Persiani e Orientali"
+    ],
+    "subcategoriesEn": [
+      "Fini & Seta",
+      "Persiani e Orientali"
+    ],
     "materials": [],
     "material": "",
     "materialsEn": [],
@@ -11147,13 +13324,30 @@
       ],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Fini & Seta",
+          "Persiani e Orientali"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "kerman-358x270",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-14T17:27:33.807Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "kerman-358x270",
     "title": "Kerman",
@@ -11169,8 +13363,14 @@
     "categoriesEn": [
       "Rugs"
     ],
-    "subcategories": [],
-    "subcategoriesEn": [],
+    "subcategories": [
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
+    ],
+    "subcategoriesEn": [
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
+    ],
     "materials": [],
     "material": "",
     "materialsEn": [],
@@ -11243,13 +13443,30 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "kerman-407x297",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-10-14T17:27:33.807Z",
+    "updatedAt": "2026-11-25T09:34:50.509Z",
     "reviewedAt": "",
     "slug": "kerman-407x297",
     "title": "Kerman",
@@ -11265,8 +13482,14 @@
     "categoriesEn": [
       "Rugs"
     ],
-    "subcategories": [],
-    "subcategoriesEn": [],
+    "subcategories": [
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
+    ],
+    "subcategoriesEn": [
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
+    ],
     "materials": [],
     "material": "",
     "materialsEn": [],
@@ -11338,13 +13561,30 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Tappeti",
+        "subcategories": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ],
+        "categoryEn": "Rugs",
+        "subcategoriesEn": [
+          "Persiani e Orientali",
+          "Vecchi & Antichi"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "khorjin-nomadici-155x68",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "",
+    "updatedAt": "2026-11-28T16:31:05.502Z",
     "reviewedAt": "",
     "slug": "khorjin-nomadici-155x68",
     "title": "Khorjin",
@@ -11352,16 +13592,20 @@
     "hasEnglish": true,
     "slugEn": "khorjin-nomadic-155x68-en",
     "titleEn": "Khorjin",
-    "category": "Nomadici",
+    "category": "Etnici",
     "categories": [
-      "Nomadici"
+      "Etnici"
     ],
-    "categoryEn": "Nomadic",
+    "categoryEn": "Etnici",
     "categoriesEn": [
-      "Nomadic"
+      "Etnici"
     ],
-    "subcategories": [],
-    "subcategoriesEn": [],
+    "subcategories": [
+      "Khorjin"
+    ],
+    "subcategoriesEn": [
+      "Khorjin"
+    ],
     "materials": [],
     "material": "",
     "materialsEn": [],
@@ -11439,7 +13683,22 @@
       ],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Etnici",
+        "subcategories": [
+          "Khorjin"
+        ],
+        "categoryEn": "Etnici",
+        "subcategoriesEn": [
+          "Khorjin"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-12x5",
@@ -11534,7 +13793,22 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Coppa"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Bowl"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-12x5-coppa",
@@ -11629,7 +13903,22 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Coppa"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Bowl"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-18x18",
@@ -11718,7 +14007,22 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Piastrella"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Tile"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-21x27",
@@ -11807,7 +14111,22 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Piastrella"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Tile"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-blu-18x18",
@@ -11896,7 +14215,22 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Piastrella"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Tile"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-27x21",
@@ -11985,7 +14319,22 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Piastrella"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Tile"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-14x10",
@@ -12074,7 +14423,22 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Piastrella"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Tile"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-15x15",
@@ -12163,7 +14527,22 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Piastrella"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Tile"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-10x10",
@@ -12252,7 +14631,22 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Piastrella"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Tile"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-10x10-persia",
@@ -12341,7 +14735,22 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Piastrella"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Tile"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-15x15-persia",
@@ -12430,7 +14839,22 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Piastrella"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Tile"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-11x11",
@@ -12519,7 +14943,22 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Piastrella"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Tile"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-7x7",
@@ -12608,7 +15047,22 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Piastrella"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Tile"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-24x24",
@@ -12703,7 +15157,22 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Statua"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Statue"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-31x23",
@@ -12792,7 +15261,22 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Piastrella"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Tile"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-23x21",
@@ -12887,7 +15371,22 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Statua"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Statue"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-13x7",
@@ -12982,7 +15481,22 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Coppa"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Bowl"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-20x10",
@@ -13077,7 +15591,22 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Coppa"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Bowl"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-20x20",
@@ -13166,7 +15695,22 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Piastrella"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Tile"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-65x15",
@@ -13262,7 +15806,22 @@
         }
       ],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Porta Ombrelli"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Decorative Umbrella Stand"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-36x17",
@@ -13357,7 +15916,22 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Coppa"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Bowl"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-40x6",
@@ -13452,7 +16026,22 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Piatto"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Plate"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-20x20-animale",
@@ -13547,7 +16136,22 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Statua"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Statue"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-60x22",
@@ -13638,7 +16242,22 @@
     "watermarkPositions": [
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Porta Ombrelli"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Decorative Umbrella Stand"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-18x25",
@@ -13733,7 +16352,22 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Statua"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Statue"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-21x8",
@@ -13828,7 +16462,22 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Coppa"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Bowl"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-41x34",
@@ -13919,7 +16568,22 @@
     "watermarkPositions": [
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Vaso"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Vase"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-36x5",
@@ -14014,7 +16678,22 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Piatto"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Plate"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-30x10",
@@ -14109,7 +16788,22 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Vaso"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Vase"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-74x25",
@@ -14200,7 +16894,22 @@
     "watermarkPositions": [
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Porta Ombrelli"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Decorative Umbrella Stand"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-22x19",
@@ -14295,7 +17004,22 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Statua"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Statue"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-20x10-persian",
@@ -14390,7 +17114,22 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Vaso"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Vase"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-22x22",
@@ -14485,7 +17224,22 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Coppa"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Bowl"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-20x11-persiana",
@@ -14580,7 +17334,22 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Coppa"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Bowl"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-51x21",
@@ -14667,7 +17436,18 @@
     "watermarkPositions": [
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": []
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-28x12",
@@ -14762,7 +17542,22 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Coppa"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Bowl"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-39x14",
@@ -14857,7 +17652,22 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Porta Ombrelli"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Decorative Umbrella Stand"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-17x8",
@@ -14952,7 +17762,22 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Coppa"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Bowl"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-16x7",
@@ -15043,7 +17868,22 @@
     "watermarkPositions": [
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Coppa"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Bowl"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "maiolica-20x10-persian-coppa",
@@ -15138,7 +17978,22 @@
       [],
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Coppa"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Bowl"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "khatam",
@@ -15227,7 +18082,22 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Khatam",
+        "subcategories": [
+          "Pipa"
+        ],
+        "categoryEn": "Khatam",
+        "subcategoriesEn": [
+          "Pipe"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "miniature",
@@ -15312,7 +18182,18 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Miniatura",
+        "subcategories": [],
+        "categoryEn": "Miniature",
+        "subcategoriesEn": []
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "miniatura",
@@ -15397,7 +18278,18 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Miniatura",
+        "subcategories": [],
+        "categoryEn": "Miniature",
+        "subcategoriesEn": []
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "miniatura-persiana",
@@ -15470,7 +18362,18 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Miniatura",
+        "subcategories": [],
+        "categoryEn": "Miniature",
+        "subcategoriesEn": []
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "miniatura-pers",
@@ -15555,7 +18458,18 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Miniatura",
+        "subcategories": [],
+        "categoryEn": "Miniature",
+        "subcategoriesEn": []
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "vaso-cesellato",
@@ -15640,7 +18554,18 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Cesellatura",
+        "subcategories": [],
+        "categoryEn": "Metal chasing",
+        "subcategoriesEn": []
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "statua",
@@ -15731,7 +18656,22 @@
     "watermarkPositions": [
       [],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Maiolica",
+        "subcategories": [
+          "Statua"
+        ],
+        "categoryEn": "Maiolica",
+        "subcategoriesEn": [
+          "Statue"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "khatam-astuccio",
@@ -15820,13 +18760,28 @@
     "watermarkOpacity": 1,
     "watermarkPositions": [
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Khatam",
+        "subcategories": [
+          "Astucci"
+        ],
+        "categoryEn": "Khatam",
+        "subcategoriesEn": [
+          "Cases"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "turkmeno-130x75",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "2026-10-30T18:03:36.620Z",
-    "updatedAt": "2026-10-30T18:03:36.620Z",
+    "updatedAt": "2026-11-28T16:31:05.502Z",
     "reviewedAt": "",
     "slug": "turkmeno-130x75",
     "title": "Turkmeno",
@@ -15834,13 +18789,13 @@
     "hasEnglish": true,
     "slugEn": "turkmeno-130x75-en",
     "titleEn": "Turkmen",
-    "category": "Nomadici",
+    "category": "Etnici",
     "categories": [
-      "Nomadici"
+      "Etnici"
     ],
-    "categoryEn": "Nomadic",
+    "categoryEn": "Etnici",
     "categoriesEn": [
-      "Nomadic"
+      "Etnici"
     ],
     "subcategories": [],
     "subcategoriesEn": [],
@@ -15912,13 +18867,24 @@
           "y": 0.49777777777777776
         }
       ]
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Etnici",
+        "subcategories": [],
+        "categoryEn": "Etnici",
+        "subcategoriesEn": []
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "turkmeno-130x90",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "2026-10-30T18:12:36.631Z",
-    "updatedAt": "2026-10-30T18:12:36.631Z",
+    "updatedAt": "2026-11-28T16:31:05.502Z",
     "reviewedAt": "",
     "slug": "turkmeno-130x90",
     "title": "Turkmeno",
@@ -15926,13 +18892,13 @@
     "hasEnglish": true,
     "slugEn": "turkmeno-130x90-en",
     "titleEn": "Turkmen",
-    "category": "Nomadici",
+    "category": "Etnici",
     "categories": [
-      "Nomadici"
+      "Etnici"
     ],
-    "categoryEn": "Nomadic",
+    "categoryEn": "Etnici",
     "categoriesEn": [
-      "Nomadic"
+      "Etnici"
     ],
     "subcategories": [],
     "subcategoriesEn": [],
@@ -16009,13 +18975,24 @@
           "y": 0.5
         }
       ]
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Etnici",
+        "subcategories": [],
+        "categoryEn": "Etnici",
+        "subcategoriesEn": []
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "qashqai-105x54",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "2026-10-30T18:22:38.031Z",
-    "updatedAt": "2026-10-30T18:22:38.031Z",
+    "updatedAt": "2026-11-28T16:31:05.502Z",
     "reviewedAt": "",
     "slug": "qashqai-105x54",
     "title": "Qashqai",
@@ -16023,16 +19000,20 @@
     "hasEnglish": true,
     "slugEn": "qashqai-105x54-en",
     "titleEn": "Qashqai",
-    "category": "Nomadici",
+    "category": "Etnici",
     "categories": [
-      "Nomadici"
+      "Etnici"
     ],
-    "categoryEn": "Nomadic",
+    "categoryEn": "Etnici",
     "categoriesEn": [
-      "Nomadic"
+      "Etnici"
     ],
-    "subcategories": [],
-    "subcategoriesEn": [],
+    "subcategories": [
+      "Khorjin"
+    ],
+    "subcategoriesEn": [
+      "Khorjin"
+    ],
     "materials": [],
     "material": "",
     "materialsEn": [],
@@ -16113,13 +19094,28 @@
           "y": 0.4986111111111111
         }
       ]
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Etnici",
+        "subcategories": [
+          "Khorjin"
+        ],
+        "categoryEn": "Etnici",
+        "subcategoriesEn": [
+          "Khorjin"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "qashqai-khorjin-104x54",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "2026-10-30T18:29:56.895Z",
-    "updatedAt": "2026-10-30T18:29:56.895Z",
+    "updatedAt": "2026-11-28T16:31:05.502Z",
     "reviewedAt": "",
     "slug": "qashqai-khorjin-104x54",
     "title": "Qashqai",
@@ -16127,13 +19123,13 @@
     "hasEnglish": true,
     "slugEn": "qashqai-khorjin-104x54-en",
     "titleEn": "Qashqai",
-    "category": "Nomadici",
+    "category": "Etnici",
     "categories": [
-      "Nomadici"
+      "Etnici"
     ],
-    "categoryEn": "Nomadic",
+    "categoryEn": "Etnici",
     "categoriesEn": [
-      "Nomadic"
+      "Etnici"
     ],
     "subcategories": [
       "Khorjin"
@@ -16214,13 +19210,28 @@
           "y": 0.5013888888888889
         }
       ]
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Etnici",
+        "subcategories": [
+          "Khorjin"
+        ],
+        "categoryEn": "Etnici",
+        "subcategoriesEn": [
+          "Khorjin"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "qucian-namakdan-66x54",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "2026-10-31T14:23:59.162Z",
-    "updatedAt": "2026-10-31T14:23:59.162Z",
+    "updatedAt": "2026-11-28T16:31:05.502Z",
     "reviewedAt": "",
     "slug": "qucian-namakdan-66x54",
     "title": "Qucian",
@@ -16228,13 +19239,13 @@
     "hasEnglish": true,
     "slugEn": "qucian-namakdan-66x54-en",
     "titleEn": "Qucian",
-    "category": "Nomadici",
+    "category": "Etnici",
     "categories": [
-      "Nomadici"
+      "Etnici"
     ],
-    "categoryEn": "Nomadic",
+    "categoryEn": "Etnici",
     "categoriesEn": [
-      "Nomadic"
+      "Etnici"
     ],
     "subcategories": [
       "Namakdan"
@@ -16315,13 +19326,28 @@
           "y": 0.4986111111111111
         }
       ]
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Etnici",
+        "subcategories": [
+          "Namakdan"
+        ],
+        "categoryEn": "Etnici",
+        "subcategoriesEn": [
+          "Namakdan"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "qashqai-qashoqdan-75x35",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "2026-10-31T14:34:48.750Z",
-    "updatedAt": "2026-10-31T14:34:48.750Z",
+    "updatedAt": "2026-11-28T16:31:05.502Z",
     "reviewedAt": "",
     "slug": "qashqai-qashoqdan-75x35",
     "title": "Qashqai",
@@ -16329,13 +19355,13 @@
     "hasEnglish": true,
     "slugEn": "qashqai-qashoqdan-75x35-en",
     "titleEn": "Qashqai",
-    "category": "Nomadici",
+    "category": "Etnici",
     "categories": [
-      "Nomadici"
+      "Etnici"
     ],
-    "categoryEn": "Nomadic",
+    "categoryEn": "Etnici",
     "categoriesEn": [
-      "Nomadic"
+      "Etnici"
     ],
     "subcategories": [
       "Qashoqdan"
@@ -16416,13 +19442,28 @@
           "y": 0.4979166666666667
         }
       ]
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Etnici",
+        "subcategories": [
+          "Qashoqdan"
+        ],
+        "categoryEn": "Etnici",
+        "subcategoriesEn": [
+          "Qashoqdan"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "qashqai-28x28",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "2026-10-31T15:15:43.533Z",
-    "updatedAt": "2026-10-31T15:15:43.533Z",
+    "updatedAt": "2026-11-28T16:31:05.502Z",
     "reviewedAt": "",
     "slug": "qashqai-28x28",
     "title": "Qashqai",
@@ -16430,13 +19471,13 @@
     "hasEnglish": true,
     "slugEn": "qashqai-28x28-en",
     "titleEn": "Qashqai",
-    "category": "Nomadici",
+    "category": "Etnici",
     "categories": [
-      "Nomadici"
+      "Etnici"
     ],
-    "categoryEn": "Nomadic",
+    "categoryEn": "Etnici",
     "categoriesEn": [
-      "Nomadic"
+      "Etnici"
     ],
     "subcategories": [],
     "subcategoriesEn": [],
@@ -16513,13 +19554,24 @@
           "y": 0.5
         }
       ]
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Etnici",
+        "subcategories": [],
+        "categoryEn": "Etnici",
+        "subcategoriesEn": []
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "qucian-khorjin-97x37",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "2026-10-31T16:25:06.085Z",
-    "updatedAt": "2026-10-31T16:25:06.085Z",
+    "updatedAt": "2026-11-28T16:31:05.502Z",
     "reviewedAt": "",
     "slug": "qucian-khorjin-97x37",
     "title": "Qucian",
@@ -16527,13 +19579,13 @@
     "hasEnglish": true,
     "slugEn": "qucian-khorjin-97x37-en",
     "titleEn": "Qucian",
-    "category": "Nomadici",
+    "category": "Etnici",
     "categories": [
-      "Nomadici"
+      "Etnici"
     ],
-    "categoryEn": "Nomadic",
+    "categoryEn": "Etnici",
     "categoriesEn": [
-      "Nomadic"
+      "Etnici"
     ],
     "subcategories": [
       "Khorjin"
@@ -16614,13 +19666,28 @@
           "y": 0.4986111111111111
         }
       ]
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Etnici",
+        "subcategories": [
+          "Khorjin"
+        ],
+        "categoryEn": "Etnici",
+        "subcategoriesEn": [
+          "Khorjin"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "qashqai-sofreh-190x84",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "2026-10-31T16:35:55.379Z",
-    "updatedAt": "2026-10-31T16:35:55.379Z",
+    "updatedAt": "2026-11-28T16:31:05.502Z",
     "reviewedAt": "",
     "slug": "qashqai-sofreh-190x84",
     "title": "Qashqai",
@@ -16628,13 +19695,13 @@
     "hasEnglish": true,
     "slugEn": "qashqai-sofreh-190x84-en",
     "titleEn": "Qashqai",
-    "category": "Nomadici",
+    "category": "Etnici",
     "categories": [
-      "Nomadici"
+      "Etnici"
     ],
-    "categoryEn": "Nomadic",
+    "categoryEn": "Etnici",
     "categoriesEn": [
-      "Nomadic"
+      "Etnici"
     ],
     "subcategories": [
       "Sofreh"
@@ -16710,13 +19777,28 @@
         }
       ],
       []
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Etnici",
+        "subcategories": [
+          "Sofreh"
+        ],
+        "categoryEn": "Etnici",
+        "subcategoriesEn": [
+          "Sofreh"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "turkmeno-117x108",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "2026-10-31T16:41:38.267Z",
-    "updatedAt": "2026-10-31T16:41:38.267Z",
+    "updatedAt": "2026-11-28T16:31:05.502Z",
     "reviewedAt": "",
     "slug": "turkmeno-117x108",
     "title": "Turkmeno",
@@ -16724,13 +19806,13 @@
     "hasEnglish": true,
     "slugEn": "turkmeno-117x108-en",
     "titleEn": "Turkmen",
-    "category": "Nomadici",
+    "category": "Etnici",
     "categories": [
-      "Nomadici"
+      "Etnici"
     ],
-    "categoryEn": "Nomadic",
+    "categoryEn": "Etnici",
     "categoriesEn": [
-      "Nomadic"
+      "Etnici"
     ],
     "subcategories": [],
     "subcategoriesEn": [],
@@ -16800,13 +19882,24 @@
           "y": 0.4986111111111111
         }
       ]
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Etnici",
+        "subcategories": [],
+        "categoryEn": "Etnici",
+        "subcategoriesEn": []
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "turkmeno-namakdan-60x40",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "2026-10-31T16:57:14.397Z",
-    "updatedAt": "2026-10-31T16:57:14.397Z",
+    "updatedAt": "2026-11-28T16:31:05.502Z",
     "reviewedAt": "",
     "slug": "turkmeno-namakdan-60x40",
     "title": "Turkmeno",
@@ -16814,13 +19907,13 @@
     "hasEnglish": true,
     "slugEn": "turkmeno-namakdan-60x40-en",
     "titleEn": "Turkmen",
-    "category": "Nomadici",
+    "category": "Etnici",
     "categories": [
-      "Nomadici"
+      "Etnici"
     ],
-    "categoryEn": "Nomadic",
+    "categoryEn": "Etnici",
     "categoriesEn": [
-      "Nomadic"
+      "Etnici"
     ],
     "subcategories": [
       "Namakdan"
@@ -16901,13 +19994,28 @@
           "y": 0.4986111111111111
         }
       ]
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Etnici",
+        "subcategories": [
+          "Namakdan"
+        ],
+        "categoryEn": "Etnici",
+        "subcategoriesEn": [
+          "Namakdan"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "qashqai-27x31",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "2026-10-31T17:20:29.618Z",
-    "updatedAt": "2026-10-31T17:20:29.618Z",
+    "updatedAt": "2026-11-28T16:31:05.502Z",
     "reviewedAt": "",
     "slug": "qashqai-27x31",
     "title": "Qashqai",
@@ -16915,13 +20023,13 @@
     "hasEnglish": true,
     "slugEn": "qashqai-27x31-en",
     "titleEn": "Qashqai",
-    "category": "Nomadici",
+    "category": "Etnici",
     "categories": [
-      "Nomadici"
+      "Etnici"
     ],
-    "categoryEn": "Nomadic",
+    "categoryEn": "Etnici",
     "categoriesEn": [
-      "Nomadic"
+      "Etnici"
     ],
     "subcategories": [],
     "subcategoriesEn": [],
@@ -16998,13 +20106,24 @@
           "y": 0.49722222222222223
         }
       ]
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Etnici",
+        "subcategories": [],
+        "categoryEn": "Etnici",
+        "subcategoriesEn": []
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "turkmeno-108x108",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "2026-10-31T17:30:10.325Z",
-    "updatedAt": "2026-10-31T17:30:10.325Z",
+    "updatedAt": "2026-11-28T16:31:05.502Z",
     "reviewedAt": "",
     "slug": "turkmeno-108x108",
     "title": "Turkmeno",
@@ -17012,13 +20131,13 @@
     "hasEnglish": true,
     "slugEn": "turkmeno-108x108-en",
     "titleEn": "Turkmen",
-    "category": "Nomadici",
+    "category": "Etnici",
     "categories": [
-      "Nomadici"
+      "Etnici"
     ],
-    "categoryEn": "Nomadic",
+    "categoryEn": "Etnici",
     "categoriesEn": [
-      "Nomadic"
+      "Etnici"
     ],
     "subcategories": [],
     "subcategoriesEn": [],
@@ -17088,13 +20207,24 @@
           "y": 0.4984126984126984
         }
       ]
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Etnici",
+        "subcategories": [],
+        "categoryEn": "Etnici",
+        "subcategoriesEn": []
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "qashqai-khorjin-88x54",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "2026-10-31T17:45:04.801Z",
-    "updatedAt": "2026-10-31T17:45:04.801Z",
+    "updatedAt": "2026-11-28T16:31:05.502Z",
     "reviewedAt": "",
     "slug": "qashqai-khorjin-88x54",
     "title": "Qashqai",
@@ -17102,13 +20232,13 @@
     "hasEnglish": true,
     "slugEn": "qashqai-khorjin-88x54-en",
     "titleEn": "Qashqai",
-    "category": "Nomadici",
+    "category": "Etnici",
     "categories": [
-      "Nomadici"
+      "Etnici"
     ],
-    "categoryEn": "Nomadic",
+    "categoryEn": "Etnici",
     "categoriesEn": [
-      "Nomadic"
+      "Etnici"
     ],
     "subcategories": [
       "Khorjin"
@@ -17189,13 +20319,28 @@
           "y": 0.4986111111111111
         }
       ]
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Etnici",
+        "subcategories": [
+          "Khorjin"
+        ],
+        "categoryEn": "Etnici",
+        "subcategoriesEn": [
+          "Khorjin"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "turkmeno-khorjin-100x52",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "2026-11-01T10:30:29.440Z",
-    "updatedAt": "2026-11-01T10:30:29.440Z",
+    "updatedAt": "2026-11-28T16:31:05.502Z",
     "reviewedAt": "",
     "slug": "turkmeno-khorjin-100x52",
     "title": "Turkmeno",
@@ -17203,13 +20348,13 @@
     "hasEnglish": true,
     "slugEn": "turkmeno-khorjin-100x52-en",
     "titleEn": "Turkmen",
-    "category": "Nomadici",
+    "category": "Etnici",
     "categories": [
-      "Nomadici"
+      "Etnici"
     ],
-    "categoryEn": "Nomadic",
+    "categoryEn": "Etnici",
     "categoriesEn": [
-      "Nomadic"
+      "Etnici"
     ],
     "subcategories": [
       "Khorjin"
@@ -17290,13 +20435,28 @@
           "y": 0.5041666666666667
         }
       ]
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Etnici",
+        "subcategories": [
+          "Khorjin"
+        ],
+        "categoryEn": "Etnici",
+        "subcategoriesEn": [
+          "Khorjin"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   },
   {
     "id": "qashqai-khorjin-104x46",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "createdAt": "2026-11-01T11:21:44.226Z",
-    "updatedAt": "2026-11-01T11:21:44.226Z",
+    "updatedAt": "2026-11-28T16:31:05.502Z",
     "reviewedAt": "",
     "slug": "qashqai-khorjin-104x46",
     "title": "Qashqai",
@@ -17304,13 +20464,13 @@
     "hasEnglish": true,
     "slugEn": "qashqai-khorjin-104x46-en",
     "titleEn": "Qashqai",
-    "category": "Nomadici",
+    "category": "Etnici",
     "categories": [
-      "Nomadici"
+      "Etnici"
     ],
-    "categoryEn": "Nomadic",
+    "categoryEn": "Etnici",
     "categoriesEn": [
-      "Nomadic"
+      "Etnici"
     ],
     "subcategories": [
       "Khorjin"
@@ -17391,6 +20551,21 @@
           "y": 0.4986111111111111
         }
       ]
-    ]
+    ],
+    "classificationVersion": 2,
+    "categoryAssignments": [
+      {
+        "category": "Etnici",
+        "subcategories": [
+          "Khorjin"
+        ],
+        "categoryEn": "Etnici",
+        "subcategoriesEn": [
+          "Khorjin"
+        ]
+      }
+    ],
+    "unresolvedSubcategories": [],
+    "classificationNeedsReview": false
   }
 ]

@@ -1,31 +1,16 @@
 {
   "categories": [
-    "Ceramiche",
-    "Cesellatura",
-    "Khatam",
     "Maiolica",
+    "Cesellatura",
+    "Kilim",
+    "Khatam",
     "Miniatura",
-    "Nomadici",
+    "Etnici",
     "Papier-mâché",
     "Senza categoria",
     "Tappeti"
   ],
   "subcategoriesByCategory": {
-    "Ceramiche": [
-      "Altri oggetti",
-      "Ciotole",
-      "Piatti",
-      "Vasi"
-    ],
-    "Cesellatura": [],
-    "Khatam": [
-      "Altri oggetti",
-      "Astucci",
-      "Cofanetti",
-      "Miniatura",
-      "Pipa",
-      "Scatole"
-    ],
     "Maiolica": [
       "Animale",
       "Coppa",
@@ -36,9 +21,20 @@
       "Statua",
       "Vaso"
     ],
+    "Cesellatura": [],
+    "Kilim": [],
+    "Khatam": [
+      "Altri oggetti",
+      "Astucci",
+      "Cofanetti",
+      "Miniatura",
+      "Pipa",
+      "Scatole"
+    ],
     "Miniatura": [],
-    "Nomadici": [
+    "Etnici": [
       "Khorjin",
+      "Kilim & Etnici",
       "Namakdan",
       "Qashoqdan",
       "Sofreh"
@@ -51,14 +47,10 @@
     ],
     "Senza categoria": [],
     "Tappeti": [
-      "100% Lana",
-      "Antico",
-      "Classico",
-      "Contemporaneo",
-      "Figurativo",
-      "Fine",
-      "Kilim",
-      "Runner"
+      "Fini & Seta",
+      "Gabbeh",
+      "Persiani e Orientali",
+      "Vecchi & Antichi"
     ]
   },
   "materials": [
@@ -84,33 +76,22 @@
   "fallbackCategory": "Senza categoria",
   "categoryLabelsEn": {
     "Tappeti": "Rugs",
-    "Nomadici": "Nomadic",
     "Maiolica": "Maiolica",
     "Khatam": "Khatam",
     "Papier-mâché": "Papier-mâché",
-    "Ceramiche": "Ceramics",
     "Senza categoria": "Uncategorized",
     "Cesellatura": "Metal chasing",
-    "Miniatura": "Miniature"
+    "Miniatura": "Miniature",
+    "Kilim": "Kilim",
+    "Etnici": "Etnici"
   },
   "subcategoryLabelsEn": {
     "Miniatura": "Miniature",
-    "100% Lana": "100% Wool",
-    "Classico": "Classic",
-    "Antico": "Antique",
-    "Fine": "Fine",
-    "Contemporaneo": "Contemporary",
-    "Figurativo": "Figurative",
-    "Kilim": "Kilim",
-    "Runner": "Runner",
     "Astucci": "Cases",
     "Scatole": "Boxes",
     "Cofanetti": "Caskets",
     "Altri oggetti": "Other objects",
     "Oggetti decorativi": "Decorative objects",
-    "Vasi": "Vases",
-    "Piatti": "Plates",
-    "Ciotole": "Bowls",
     "Coppa": "Bowl",
     "Statua": "Statue",
     "Piatto": "Plate",
@@ -119,7 +100,8 @@
     "Piastrella": "Tile",
     "Porta Penne": "Pencil Holders",
     "Animale": "Animals",
-    "Pipa": "Pipe"
+    "Pipa": "Pipe",
+    "Gabbeh": "Gabbeh"
   },
   "materialLabelsEn": {
     "Lana": "wool",
@@ -136,5 +118,250 @@
   },
   "availabilityLabelsEn": {},
   "aiKnowledgeByCategory": {},
-  "aiKnowledgeBySubcategory": {}
+  "aiKnowledgeBySubcategory": {},
+  "subcategoryLabelsEnByCategory": {
+    "Tappeti": {
+      "Gabbeh": "Gabbeh"
+    },
+    "Etnici": {
+      "Kilim & Etnici": "Kilim & Etnici"
+    }
+  },
+  "catalogNavigation": {
+    "version": 2,
+    "macros": [
+      {
+        "id": "rug",
+        "nameIt": "Tappeti",
+        "nameEn": "Rugs",
+        "showEntry": true,
+        "showFilter": true,
+        "skipSingleCategory": true
+      },
+      {
+        "id": "nomad",
+        "nameIt": "Kilim & Etnici",
+        "nameEn": "Kilim & Etnici",
+        "showEntry": true,
+        "showFilter": true,
+        "showAll": false
+      },
+      {
+        "id": "craft",
+        "nameIt": "Artigianato persiano",
+        "nameEn": "Persian handicrafts",
+        "showEntry": true,
+        "showFilter": true,
+        "showAll": false
+      }
+    ],
+    "categories": {
+      "Maiolica": {
+        "macroId": "craft",
+        "showEntry": true,
+        "showFilter": true,
+        "allPosition": 0,
+        "subcategories": {
+          "Animale": {
+            "showEntry": true,
+            "showFilter": true
+          },
+          "Coppa": {
+            "showEntry": true,
+            "showFilter": true
+          },
+          "Piastrella": {
+            "showEntry": true,
+            "showFilter": true
+          },
+          "Piatto": {
+            "showEntry": true,
+            "showFilter": true
+          },
+          "Porta Ombrelli": {
+            "showEntry": true,
+            "showFilter": true
+          },
+          "Porta Penne": {
+            "showEntry": true,
+            "showFilter": true
+          },
+          "Statua": {
+            "showEntry": true,
+            "showFilter": true
+          },
+          "Vaso": {
+            "showEntry": true,
+            "showFilter": true
+          }
+        }
+      },
+      "Khatam": {
+        "macroId": "craft",
+        "showEntry": true,
+        "showFilter": true,
+        "subcategories": {
+          "Altri oggetti": {
+            "showEntry": true,
+            "showFilter": true
+          },
+          "Astucci": {
+            "showEntry": true,
+            "showFilter": true
+          },
+          "Cofanetti": {
+            "showEntry": true,
+            "showFilter": true
+          },
+          "Miniatura": {
+            "showEntry": true,
+            "showFilter": true
+          },
+          "Pipa": {
+            "showEntry": true,
+            "showFilter": true
+          },
+          "Scatole": {
+            "showEntry": true,
+            "showFilter": true
+          }
+        }
+      },
+      "Kilim": {
+        "macroId": "nomad",
+        "showEntry": true,
+        "showFilter": true,
+        "subcategories": {}
+      },
+      "Papier-mâché": {
+        "macroId": "craft",
+        "showEntry": true,
+        "showFilter": true,
+        "showAll": true,
+        "allPosition": 0,
+        "subcategories": {
+          "Astucci": {
+            "showEntry": true,
+            "showFilter": true
+          },
+          "Miniatura": {
+            "showEntry": true,
+            "showFilter": true
+          },
+          "Oggetti decorativi": {
+            "showEntry": true,
+            "showFilter": true
+          },
+          "Scatole": {
+            "showEntry": true,
+            "showFilter": true
+          }
+        }
+      },
+      "Miniatura": {
+        "macroId": "craft",
+        "showEntry": true,
+        "showFilter": true,
+        "showAll": false,
+        "subcategories": {}
+      },
+      "Etnici": {
+        "macroId": "nomad",
+        "showEntry": true,
+        "showFilter": true,
+        "allPosition": 0,
+        "subcategories": {
+          "Khorjin": {
+            "showEntry": true,
+            "showFilter": true
+          },
+          "Kilim & Etnici": {
+            "showEntry": false,
+            "showFilter": true
+          },
+          "Namakdan": {
+            "showEntry": true,
+            "showFilter": true
+          },
+          "Qashoqdan": {
+            "showEntry": true,
+            "showFilter": true
+          },
+          "Sofreh": {
+            "showEntry": true,
+            "showFilter": true
+          }
+        }
+      },
+      "Cesellatura": {
+        "macroId": "craft",
+        "showEntry": true,
+        "showFilter": true,
+        "subcategories": {}
+      },
+      "Senza categoria": {
+        "macroId": null,
+        "showEntry": false,
+        "showFilter": true,
+        "subcategories": {}
+      },
+      "Tappeti": {
+        "macroId": "rug",
+        "showEntry": true,
+        "showFilter": true,
+        "showAll": false,
+        "allPosition": 0,
+        "subcategories": {
+          "Persiani e Orientali": {
+            "showEntry": true,
+            "showFilter": true
+          },
+          "Fini & Seta": {
+            "showEntry": true,
+            "showFilter": true
+          },
+          "Gabbeh": {
+            "showEntry": false,
+            "showFilter": true
+          },
+          "Vecchi & Antichi": {
+            "showEntry": true,
+            "showFilter": true
+          }
+        }
+      }
+    }
+  },
+  "removedSubcategoryTranslations": [
+    "100% Lana",
+    "Antico",
+    "Classico",
+    "Contemporaneo",
+    "Fine",
+    "Runner",
+    "Figurativo",
+    "Ciotole",
+    "Piatti",
+    "Vasi",
+    "Kilim"
+  ],
+  "categoryOrder": [
+    "Maiolica",
+    "Khatam",
+    "Kilim",
+    "Papier-mâché",
+    "Miniatura",
+    "Etnici",
+    "Cesellatura",
+    "Senza categoria",
+    "Tappeti"
+  ],
+  "subcategoryOrderByCategory": {
+    "Tappeti": [
+      "Persiani e Orientali",
+      "Fini & Seta",
+      "Gabbeh",
+      "Vecchi & Antichi"
+    ]
+  }
 }

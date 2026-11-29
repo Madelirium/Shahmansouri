@@ -41,3 +41,20 @@
 }
 #catalog-initial-layer { padding-top: 6px; }
 @media(min-width:900px){ #catalog-initial-layer { padding-top: 10px; } }
+
+#catalog-initial-layer [hidden]{display:none!important}
+#catalog-initial-layer .craft-header{display:flex;align-items:center;gap:16px;margin:0 0 16px}
+#catalog-initial-layer .craft-header h2{font:normal 26px/1.2 Georgia,serif;color:#fff;margin:0}
+#catalog-initial-layer .macro-navigation-back{min-height:44px;padding:10px 14px;color:#5b2f11;background:#fff7e6;border:1px solid #d6c4a3;border-radius:8px;font:inherit;cursor:pointer;flex-shrink:0}
+#catalog-initial-layer #craft-back{flex:none;min-height:44px;padding:10px 14px;border:1px solid #ffffff66;border-radius:8px;background:#2d211bc9;color:#fff;font:16px Georgia,serif;cursor:pointer}
+#catalog-initial-layer #craft-back:hover{background:#59412f}
+#catalog-initial-layer .craft-grid{display:grid;gap:12px}
+#catalog-initial-layer .craft-grid .initial-banner{min-height:104px;gap:14px}
+#catalog-initial-layer .craft-grid .initial-banner img{width:112px;flex-basis:112px;height:112px;padding:5px}
+#catalog-initial-layer .craft-grid .initial-banner strong{font-size:23px}
+@media(max-width:350px){#catalog-initial-layer .craft-header h2{font-size:21px}#catalog-initial-layer .craft-grid .initial-banner strong{font-size:21px}#catalog-initial-layer .craft-grid .initial-banner img{width:96px;flex-basis:96px;height:104px}}
+@media(min-width:900px){#catalog-initial-layer.crafts-open{width:1060px}#catalog-initial-layer .craft-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}#catalog-initial-layer .craft-grid .initial-banner{flex-direction:row;padding:0 12px 0 0;align-items:center;gap:12px}#catalog-initial-layer .craft-grid .initial-banner img{width:132px;flex-basis:132px;height:156px}#catalog-initial-layer .craft-grid .initial-banner span{padding:12px 0}#catalog-initial-layer .craft-grid .initial-banner strong{min-height:0;font-size:24px}#catalog-initial-layer .craft-grid .initial-banner small{font-size:15px}#catalog-initial-layer .craft-grid .initial-banner b{position:static;font-size:20px}}
+
+#catalog-initial-layer #nomad-back{flex:none;min-height:44px;padding:10px 14px;border:1px solid #ffffff66;border-radius:8px;background:#2d211bc9;color:#fff;font:16px Georgia,serif;cursor:pointer}#catalog-initial-layer #nomad-back:hover{background:#59412f}
+
+#catalog-initial-layer #rug-back{flex:none;min-height:44px;padding:10px 14px;border:1px solid #ffffff66;border-radius:8px;background:#2d211bc9;color:#fff;font:16px Georgia,serif;cursor:pointer}#catalog-initial-layer #rug-back:hover{background:#59412f}

@@ -1,62 +1,309 @@
 (() => {
   'use strict';
+function readCatalogNavigation(options = {}) {
+    const fallback = { version: 1, categories: {} };
+    const config = options?.catalogNavigation;
+    if (config === undefined) return fallback;
+    const object = value => value !== null && typeof value === "object" && !Array.isArray(value);
+    if (!object(config) || ![1, 2].includes(config.version) || !object(config.categories)) return fallback;
+    if (config.version === 2) {
+        if (!Array.isArray(config.macros)) return fallback;
+        const ids = new Set();
+        for (const macro of config.macros) {
+            if (!object(macro) || typeof macro.id !== "string" || !macro.id.trim() || ids.has(macro.id)
+                || ![macro.nameIt, macro.nameEn].every(value => typeof value === "string" && value.trim())
+                || typeof macro.showEntry !== "boolean" || typeof macro.showFilter !== "boolean"
+                || (macro.showAll !== undefined && typeof macro.showAll !== "boolean")
+                || (macro.allPosition !== undefined && (!Number.isSafeInteger(macro.allPosition) || macro.allPosition < 0))
+                || (macro.skipSingleCategory !== undefined && typeof macro.skipSingleCategory !== "boolean")) return fallback;
+            ids.add(macro.id);
+        }
+        for (const record of Object.values(config.categories)) if (!object(record) || !(record.macroId === null || ids.has(record.macroId))) return fallback;
+    }
+    for (const [name, record] of Object.entries(config.categories)) {
+        if (!name.trim() || !object(record) || (record.group !== undefined && !["rug", "nomad", "craft", "none"].includes(record.group))) return fallback;
+        if (["showEntry", "showFilter"].some(key => record[key] !== undefined && typeof record[key] !== "boolean")) return fallback;
+        if (config.version === 2 && record.showAll !== undefined && typeof record.showAll !== "boolean") return fallback;
+        if (config.version === 2 && record.allPosition !== undefined && (!Number.isSafeInteger(record.allPosition) || record.allPosition < 0)) return fallback;
+        if (record.subcategories !== undefined) {
+            if (!object(record.subcategories)) return fallback;
+            for (const [subtype, settings] of Object.entries(record.subcategories)) {
+                if (!subtype.trim() || !object(settings) || ["showEntry", "showFilter"].some(key => settings[key] !== undefined && typeof settings[key] !== "boolean")) return fallback;
+            }
+        }
+    }
+    return config;
+}
+
+function catalogNavigationCategory(category, navigation) {
+    const defaults = category === "Tappeti" ? "rug" : category === "Nomadici" ? "nomad"
+        : ["Maiolica", "Khatam", "Papier-mâché", "Miniatura", "Cesellatura"].includes(category) ? "craft" : "none";
+    const record = navigation.categories[category] || {};
+    if (navigation.version === 2) {
+        const macroId = record.macroId || null;
+        const macro = navigation.macros.find(item => item.id === macroId);
+        return { group: macroId, macroId, showEntry: (record.showEntry ?? (macroId !== null)) && (!macro || macro.showEntry),
+            showFilter: (record.showFilter ?? true) && (!macro || macro.showFilter) };
+    }
+    const group = record.group === undefined ? defaults : record.group;
+    return { group, showEntry: group !== "none" && (record.showEntry === undefined ? true : record.showEntry),
+        showFilter: record.showFilter === undefined ? true : record.showFilter };
+}
+
+function catalogNavigationSubcategory(category, subtype, navigation) {
+    const record = navigation.categories[category]?.subcategories?.[subtype] || {};
+    return { showEntry: record.showEntry === undefined ? true : record.showEntry,
+        showFilter: record.showFilter === undefined ? true : record.showFilter };
+}
+
+function sortCatalogNavigation(values, order, historical = []) {
+    const explicit = Array.isArray(order) ? order.filter(value => typeof value === "string") : [];
+    const priority = value => explicit.includes(value) ? explicit.indexOf(value) : explicit.length + (historical.includes(value) ? historical.indexOf(value) : historical.length);
+    return [...new Set(values)].sort((left, right) => priority(left) - priority(right) || left.localeCompare(right, "it"));
+}
+
   const layer = document.getElementById('catalog-initial-layer');
   if (!layer || typeof layer.showModal !== 'function') return;
-
-  // Direct filtered links and returns from product pages keep their existing context.
-  const initialQuery = new URLSearchParams(location.search);
-  const filterNames = ['category', 'categories', 'subcategory', 'subcategories',
-    'q', 'search', 'tag', 'material', 'materials', 'lengthMin', 'lengthMax',
-    'widthMin', 'widthMax', 'sort'];
-  if (filterNames.some(name => (initialQuery.get(name) || '').trim())) return;
-
-  const previousOverflow = document.documentElement.style.overflow;
-  function openLayer() {
-    if (layer.open) return;
-    layer.showModal();
-    document.documentElement.style.overflow = 'hidden';
-    layer.querySelector('.initial-banner')?.focus({preventScroll: true});
-  }
-  layer.addEventListener('close', () => {
-    document.documentElement.style.overflow = previousOverflow;
-    const title = document.querySelector('main h1');
-    if (title) {
-      title.setAttribute('tabindex', '-1');
-      title.focus({preventScroll: true});
-    }
-  });
-  // Native dialog confines keyboard focus and retains Escape as an accessible exit.
-  // The backdrop has no click-to-dismiss action; only the three cards navigate.
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', openLayer, {once: true});
-  } else openLayer();
-
-  const categoryGroups = [
-    ['Tappeti'],
-    ['Nomadici'],
-    ['Maiolica', 'Khatam', 'Papier-mâché', 'Miniatura', 'Cesellatura']
+  const query = new URLSearchParams(location.search);
+  if (['category','categories','subcategory','subcategories','classification','q','search','tag','material','materials','lengthMin','lengthMax','widthMin','widthMax','sort'].some(key => query.getAll(key).some(value => value.trim()))) return;
+  const english = document.documentElement.lang === 'en';
+  const first = document.getElementById('initial-choices');
+  const groups = [
+    {key:'rug', trigger:'[data-open-rugs]', categories:['Tappeti'], attribute:'data-rug'},
+    {key:'nomad', trigger:'[data-open-nomads]', categories:['Nomadici'], attribute:'data-nomad'},
+    {key:'craft', trigger:'[data-open-crafts]', categories:['Maiolica','Khatam','Papier-mâché','Miniatura','Cesellatura'], attribute:'data-craft'}
   ];
-  fetch(new URL('products.json', document.baseURI)).then(response => {
-    if (!response.ok) throw new Error('Products unavailable');
-    return response.json();
-  }).then(data => {
-    const products = Array.isArray(data) ? data : data.products;
-    if (!Array.isArray(products)) return;
-    layer.querySelectorAll('.initial-banner img').forEach((image, index) => {
-      const candidates = products.filter(product => {
-        const categories = product.categories?.length ? product.categories : [product.category];
-        return categories.some(category => categoryGroups[index].includes(category))
-          && (product.coverImage640 || product.coverImage);
-      });
-      if (!candidates.length) return;
-      const chosen = candidates[Math.floor(Math.random() * candidates.length)];
-      const source = chosen.coverImage640 || chosen.coverImage;
-      const preload = new Image();
-      preload.onload = () => {
-        image.src = source;
-        image.dataset.randomProduct = chosen.id || chosen.slug;
-      };
-      preload.src = source;
+  let active = null;
+  let macroBack = null;
+  const overflow = document.documentElement.style.overflow;
+  function reset(focus = true) {
+    if (!active) return;
+    const previous = active;
+    previous.panel.hidden = true;
+    previous.trigger.setAttribute('aria-expanded','false');
+    first.hidden = false;
+    layer.classList.remove('crafts-open');
+    layer.scrollTop = 0;
+    active = null;
+    if (focus) previous.trigger.focus({preventScroll:true});
+  }
+  for (const group of groups) {
+    group.panel = document.getElementById(`${group.key}-choices`);
+    group.trigger = layer.querySelector(group.trigger);
+    group.back = document.getElementById(`${group.key}-back`);
+    if (!group.panel || !group.trigger || !group.back || !first) return;
+    group.trigger.addEventListener('click', event => {
+      event.preventDefault(); reset(false); active = group;
+      first.hidden = true; group.panel.hidden = false;
+      group.trigger.setAttribute('aria-expanded','true');
+      layer.classList.add('crafts-open'); layer.scrollTop = 0;
+      group.back.focus({preventScroll:true});
     });
-  }).catch(() => { /* Keep the static category photos if data cannot load. */ });
+    group.back.addEventListener('click', () => { if (!group.backFromCategory?.()) reset(); });
+    group.panel.querySelectorAll('small').forEach(el => el.textContent = english ? 'Open catalogue' : 'Apri catalogo');
+  }
+  layer.addEventListener('cancel', event => { if (macroBack && macroBack()) {event.preventDefault(); return;} if (active) {event.preventDefault(); if (!active.backFromCategory?.()) reset();} });
+  layer.addEventListener('close', () => {
+    if(macroBack)while(macroBack(false)){};
+    active?.backFromCategory?.(false);
+    reset(false); document.documentElement.style.overflow = overflow;
+    const title = document.querySelector('main h1');
+    if (title) {title.setAttribute('tabindex','-1');title.focus({preventScroll:true});}
+  });
+  function open() {layer.showModal();document.documentElement.style.overflow='hidden';groups[0].trigger.focus({preventScroll:true});}
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded',open,{once:true}); else open();
+  function photo(image, rows) {
+    const candidates = rows.filter(p => typeof (p.coverImage640 || p.coverImage) === 'string' && (p.coverImage640 || p.coverImage).startsWith('/catalogo/products/media/'));
+    if (!image || !candidates.length) return;
+    const product = candidates[Math.floor(Math.random()*candidates.length)];
+    const url = product.coverImage640 || product.coverImage;
+    // Only local public images; a failed preload retains the original fallback.
+    if (typeof url !== 'string' || !url.startsWith('/catalogo/products/media/')) return;
+    const preload = new Image();
+    preload.onload = () => {image.src=url;image.hidden=false;image.dataset.randomProduct=product.id||product.slug||'';};
+    preload.src=url;
+  }
+  Promise.all([
+    fetch(new URL('products.json',document.baseURI)).then(r => {if(!r.ok)throw Error('products');return r.json();}),
+    fetch(new URL('catalog-options.json',document.baseURI)).then(r => r.ok?r.json():{}).catch(()=>({}))
+  ]).then(([data,options]) => {
+    const all = Array.isArray(data)?data:data.products;
+    if (!Array.isArray(all)) return;
+    options = options && typeof options === 'object' && !Array.isArray(options) ? options : {};
+    const products = all.filter(p => !english || p.hasEnglish).map(p => ProductClassification.projectClassification(p,options));
+    const assignments = product => product.categoryAssignments;
+    const categories = product => assignments(product).map(assignment => assignment.category);
+    const subcategories = (product,category) => assignments(product).filter(assignment => assignment.category===category).flatMap(assignment => assignment.subcategories);
+    function pairedLabel(category, value) {
+      for (const product of products) {
+        const assignment=assignments(product).find(assignment => assignment.category===category);
+        if(!assignment)continue;
+        if(value===undefined&&assignment.categoryEn)return assignment.categoryEn;
+        const index=assignment.subcategories.indexOf(value);
+        if(index>=0&&assignment.subcategoriesEn?.[index])return assignment.subcategoriesEn[index];
+      }
+      return null;
+    }
+    const categoryLabel = value => english ? pairedLabel(value) || options.categoryLabelsEn?.[value] || ({Tappeti:'Rugs',Nomadici:'Nomadic',Miniatura:'Miniature',Cesellatura:'Metal chasing'})[value] || value : value;
+    const subLabel = (category,value) => english ? pairedLabel(category,value) || options.subcategoryLabelsEnByCategory?.[category]?.[value] || options.subcategoryLabelsEn?.[value] || value : value;
+    const navigation = readCatalogNavigation(options);
+    const knownCategories = [...new Set([...(Array.isArray(options.categories) ? options.categories : []),
+      ...Object.keys(options.subcategoriesByCategory || {}), ...Object.keys(navigation.categories), ...products.flatMap(categories)])].filter(value=>typeof value==='string'&&value.trim());
+    if(navigation.version===2) {
+      const root = document.createElement('div'); root.className='initial-banners'; root.hidden=true;
+      const panel=document.createElement('section');panel.hidden=true;
+      const header=document.createElement('header');header.className='craft-header';
+      const back=document.createElement('button');back.type='button';back.className='macro-navigation-back';back.textContent=english?'← Back':'← Indietro';
+      const heading=document.createElement('h2');heading.id='macro-navigation-heading';panel.setAttribute('aria-labelledby',heading.id);
+      header.append(back,heading);const grid=document.createElement('div');grid.className='craft-grid';panel.append(header,grid);
+      const stack=[];const ordered=sortCatalogNavigation(knownCategories,options.categoryOrder,['Tappeti']);
+      const visible=ordered.filter(category=>catalogNavigationCategory(category,navigation).showEntry);
+      const union=keys=>products.filter(product=>categories(product).some(category=>keys.includes(category)));
+      const visibleSubtypes=(category,rows)=>sortCatalogNavigation(rows.flatMap(product=>subcategories(product,category)),options.subcategoryOrderByCategory?.[category])
+        .filter(subtype=>catalogNavigationSubcategory(category,subtype,navigation).showEntry);
+      const categoryShowAll=category=>navigation.categories[category]?.showAll!==false;
+      const appendTiles=(target,tiles,allCard,position)=>{
+        if(allCard)tiles.splice(position===undefined?tiles.length:Math.min(position,tiles.length),0,allCard);
+        target.append(...tiles);
+      };
+      function makeCard(label, rows, keys, subtype, action) {
+        const card=document.createElement('a');card.className='initial-banner';const params=new URLSearchParams();
+        if(subtype)params.set('classification',JSON.stringify([keys[0],subtype]));else keys.forEach(key=>params.append('category',key));
+        if(keys.length)card.href=`/catalogo/${english?'index-en.html':'index.html'}?${params}`;
+        if(action){card.setAttribute('role','button');card.tabIndex=0;card.addEventListener('click',event=>{event.preventDefault();action(card);});card.addEventListener('keydown',event=>{if(event.key===' '){event.preventDefault();action(card);}});}
+        const image=document.createElement('img');image.alt='';image.hidden=true;photo(image,rows);
+        const text=document.createElement('span');const title=document.createElement('strong');title.textContent=label;
+        const count=document.createElement('small');count.textContent=`${rows.length} ${english?(rows.length===1?'piece':'pieces'):(rows.length===1?'pezzo':'pezzi')}`;
+        text.append(title,count);card.append(image,text);return card;
+      }
+      const categoryView=(category,label)=>target=>{
+        const rows=union([category]);
+        const tiles=[];
+        for(const subtype of visibleSubtypes(category,rows)){
+          tiles.push(makeCard(subLabel(category,subtype),rows.filter(product=>subcategories(product,category).includes(subtype)),[category],subtype));
+        }
+        const allCard=rows.length&&categoryShowAll(category)?makeCard(english?`All ${label}`:`Tutti: ${label}`,rows,[category]):null;
+        appendTiles(target,tiles,allCard,navigation.categories[category]?.allPosition);
+      };
+      function display(view,trigger){stack.push({view,trigger,triggerLabel:trigger.querySelector('strong').textContent});render();back.focus({preventScroll:true});}
+      function render(){
+        const current=stack.at(-1);root.hidden=Boolean(current);panel.hidden=!current;layer.classList.toggle('crafts-open',Boolean(current));layer.scrollTop=0;
+        if(current){heading.textContent=current.view.label;grid.replaceChildren();current.view.render(grid);if(!grid.children.length){const empty=document.createElement('p');empty.setAttribute('role','status');empty.textContent=english?'No products available in this group.':'Nessun prodotto disponibile in questo gruppo.';grid.append(empty);}}
+      }
+      function categoryCard(category){const label=categoryLabel(category);const rows=union([category]);const opensPanel=categoryShowAll(category)||visibleSubtypes(category,rows).length>0;return makeCard(label,rows,[category],null,opensPanel?trigger=>display({label,render:categoryView(category,label)},trigger):undefined);}
+      for(const macro of navigation.macros.filter(item=>item.showEntry)){
+        const label=english?macro.nameEn:macro.nameIt;
+        const keys=visible.filter(category=>catalogNavigationCategory(category,navigation).macroId===macro.id);const rows=union(keys);
+        const populatedKeys=keys.filter(category=>union([category]).length>0);
+        if(macro.skipSingleCategory===true&&populatedKeys.length===1){
+          const category=populatedKeys[0],categoryRows=union([category]),categoryName=categoryLabel(category);
+          const opensPanel=categoryShowAll(category)||visibleSubtypes(category,categoryRows).length>0;
+          root.append(makeCard(label,categoryRows,[category],null,opensPanel?trigger=>display({label:categoryName,render:categoryView(category,categoryName)},trigger):undefined));
+          continue;
+        }
+        root.append(makeCard(label,rows,keys,null,trigger=>display({label,render:target=>{
+          const tiles=keys.filter(category=>union([category]).length).map(categoryCard);
+          const allCard=rows.length&&macro.showAll!==false?makeCard(english?`All ${label}`:`Tutti: ${label}`,rows,keys):null;
+          appendTiles(target,tiles,allCard,macro.allPosition);
+        }},trigger)));
+      }
+      for(const category of visible.filter(key=>!catalogNavigationCategory(key,navigation).macroId))if(union([category]).length)root.append(categoryCard(category));
+      if(!root.children.length){const empty=document.createElement('p');empty.textContent=english?'No groups available. Press Escape for the catalogue.':'Nessun gruppo disponibile. Premi Esc per il catalogo.';root.append(empty);}
+      macroBack=(focus=true)=>{if(!stack.length)return false;const previous=stack.pop();render();if(focus){const container=stack.length?grid:root;const destination=previous.trigger.isConnected?previous.trigger:[...container.querySelectorAll('a')].find(card=>card.querySelector('strong').textContent===previous.triggerLabel);(destination||container.querySelector('a')||back).focus({preventScroll:true});}return true;};
+      back.addEventListener('click',()=>macroBack());
+      reset(false);first.hidden=true;for(const group of groups)group.panel.hidden=true;
+      layer.append(root,panel);root.hidden=false;root.querySelector('a')?.focus({preventScroll:true});
+      return;
+    }
+    for (const group of groups) {
+      const historicalCategories = group.categories;
+      group.categories = sortCatalogNavigation(knownCategories.filter(category => {
+        const settings=catalogNavigationCategory(category,navigation);
+        return settings.group===group.key&&settings.showEntry;
+      }),options.categoryOrder,historicalCategories);
+      const rows = products.filter(p => categories(p).some(c => group.categories.includes(c)));
+      photo(group.trigger.querySelector('img'),rows);
+      const grid = group.panel.querySelector('.craft-grid');
+      const existing = [...grid.querySelectorAll(`[${group.attribute}]`)];
+      const template = existing[0];
+      if(!template)continue;
+      const focused=document.activeElement;
+      const focusedCard=existing.find(card=>card===focused||card.contains?.(focused));
+      const used = new Set();
+      const generated = [];
+      function addCard(kind,category,subtype,matches,label) {
+        if(!matches.length)return;
+        const value=kind==='all'?'':kind==='category'?(group.key==='craft'?category:`category:${category}`):group.key==='craft'?JSON.stringify([category,subtype]):subtype;
+        const reusable=existing.find(card=>!used.has(card)&&card.getAttribute(group.attribute)===value);
+        const card=reusable||template.cloneNode(true);
+        used.add(card);card.hidden=false;
+        card.removeAttribute?.('role');card.removeAttribute?.('aria-expanded');
+        card.setAttribute(group.attribute,value);
+        card.setAttribute('data-entry-category',category);
+        card.setAttribute('data-entry-subcategory',subtype);
+        card.setAttribute('data-entry-kind',kind);
+        const params = new URLSearchParams();
+        if(kind==='subcategory')params.set('classification',JSON.stringify([category,subtype]));
+        else if(kind==='category')params.set('category',category);
+        else group.categories.forEach(value=>params.append('category',value));
+        card.href = `/catalogo/${english?'index-en.html':'index.html'}?${params}`;
+        card.querySelector('strong').textContent=label;
+        card.querySelector('small').textContent = `${matches.length} ${english?(matches.length===1?'piece':'pieces'):(matches.length===1?'pezzo':'pezzi')}`;
+        if(!reusable&&card.querySelector('img'))card.querySelector('img').hidden=true;
+        photo(card.querySelector('img'),matches);
+        grid.append(card);generated.push(card);return card;
+      }
+      const craftRoots=[];
+      const craftChildren=[];
+      let selectedCraft=null;
+      const craftHeading=group.key==='craft'?group.panel.querySelector('h2'):null;
+      const originalCraftHeading=craftHeading?.textContent;
+      if(group.key==='craft')group.backFromCategory=(focus=true)=>{
+        if(!selectedCraft)return false;
+        const previous=selectedCraft;selectedCraft=null;
+        craftChildren.forEach(card=>{card.hidden=true;});craftRoots.forEach(card=>{card.hidden=false;});
+        previous.setAttribute('aria-expanded','false');
+        if(craftHeading)craftHeading.textContent=originalCraftHeading;
+        layer.scrollTop=0;if(focus)previous.focus({preventScroll:true});return true;
+      };
+      for(const category of group.categories) {
+        const categoryRows=rows.filter(product=>categories(product).includes(category));
+        const contextual=group.categories.length>1||group.key==='craft';
+        const categoryCard=contextual?addCard('category',category,'',categoryRows,categoryLabel(category)):null;
+        if(group.key==='craft'&&categoryCard)craftRoots.push(categoryCard);
+        const historicalSubtypes=(group.key==='rug'&&category==='Tappeti')||(group.key==='nomad'&&category==='Nomadici')
+          ?existing.filter(card=>card.getAttribute(group.attribute)).map(card=>card.getAttribute(group.attribute)):[];
+        const values=sortCatalogNavigation(categoryRows.flatMap(product=>subcategories(product,category)),options.subcategoryOrderByCategory?.[category],historicalSubtypes)
+          .filter(subtype=>catalogNavigationSubcategory(category,subtype,navigation).showEntry);
+        const categoryChildren=[];
+        for(const subtype of values) {
+          const matches=categoryRows.filter(product=>subcategories(product,category).includes(subtype));
+          const card=addCard('subcategory',category,subtype,matches,contextual&&group.key!=='craft'?`${categoryLabel(category)} → ${subLabel(category,subtype)}`:subLabel(category,subtype));
+          if(group.key==='craft'&&card)categoryChildren.push(card);
+        }
+        if(group.key==='craft'&&categoryCard){
+          const all=addCard('category',category,'',categoryRows,english?`All ${categoryLabel(category)}`:`Tutti: ${categoryLabel(category)}`);
+          if(all){all.setAttribute('data-entry-kind','category-all');categoryChildren.push(all);}
+          for(const card of categoryChildren){card.hidden=true;craftChildren.push(card);}
+          categoryCard.setAttribute('role','button');categoryCard.setAttribute('aria-expanded','false');
+          const openCategory=event=>{event.preventDefault();selectedCraft=categoryCard;craftRoots.forEach(card=>{card.hidden=true;});craftChildren.forEach(card=>{card.hidden=!categoryChildren.includes(card);});categoryCard.setAttribute('aria-expanded','true');if(craftHeading)craftHeading.textContent=categoryLabel(category);layer.scrollTop=0;group.back.focus({preventScroll:true});};
+          categoryCard.addEventListener('click',openCategory);
+          categoryCard.addEventListener('keydown',event=>{if(event.key===' ')openCategory(event);});
+        }
+      }
+      const allLabel=group.key==='rug'?(english?'All rugs':'Tutti i tappeti'):group.key==='nomad'?(english?'All nomadic textiles':'Tutti i manufatti nomadici'):(english?'All handicrafts':'Tutto l’artigianato');
+      const allGroupCard=addCard('all','','',rows,allLabel);
+      if(group.key==='craft'&&allGroupCard)craftRoots.push(allGroupCard);
+      existing.filter(card=>!used.has(card)).forEach(card=>{card.hidden=true;});
+      if(!rows.length) {
+        const message=template.querySelector('small').cloneNode(true);
+        message.textContent=english?'No products available in this group.':'Nessun prodotto disponibile in questo gruppo.';
+        message.setAttribute('role','status');grid.append(message);
+        const caption=group.trigger.querySelector('small');
+        if(caption)caption.textContent=english?'No products available':'Nessun prodotto disponibile';
+        const image=group.trigger.querySelector('img');if(image)image.hidden=true;
+      }
+      if(focusedCard&&!used.has(focusedCard))group.back.focus({preventScroll:true});
+    }
+  }).catch(()=>{/* Existing links and static fallback photos stay usable. */});
 })();
