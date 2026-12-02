@@ -357,6 +357,32 @@ function setupDesktopDropdowns() {
     return;
   }
 
+  const topLevel = nav.querySelector(':scope > ul');
+  if (topLevel && !topLevel.querySelector(':scope > .nav-guides')) {
+    const links = Array.from(topLevel.querySelectorAll(':scope > li > a[href]'));
+    const findPage = (names) => links.find((link) => {
+      const file = new URL(link.href).pathname.split('/').pop();
+      return names.includes(file);
+    });
+    const carpets = findPage(['tappeti.html', 'carpets.html']);
+    const crafts = findPage(['artigianato.html', 'crafts.html']);
+    if (carpets && crafts) {
+      const guides = document.createElement('li');
+      guides.className = 'dropdown nav-guides';
+      const trigger = document.createElement('span');
+      trigger.className = 'nav-parent';
+      trigger.textContent = 'Guide' + (document.documentElement.lang === 'en' ? 's' : '');
+      const submenu = document.createElement('ul');
+      submenu.className = 'submenu';
+      submenu.id = 'submenu-guides';
+      const carpetsItem = carpets.parentElement;
+      const craftsItem = crafts.parentElement;
+      carpetsItem.before(guides);
+      submenu.append(carpetsItem, craftsItem);
+      guides.append(trigger, submenu);
+    }
+  }
+
   const dropdowns = Array.from(nav.querySelectorAll('.dropdown'));
   if (!dropdowns.length) {
     return;

@@ -65,7 +65,7 @@ function sortCatalogNavigation(values, order, historical = []) {
   const layer = document.getElementById('catalog-initial-layer');
   if (!layer || typeof layer.showModal !== 'function') return;
   const query = new URLSearchParams(location.search);
-  if (['category','categories','subcategory','subcategories','classification','q','search','tag','material','materials','lengthMin','lengthMax','widthMin','widthMax','sort'].some(key => query.getAll(key).some(value => value.trim()))) return;
+  const hasSelection=['category','categories','subcategory','subcategories','classification','q','search','tag','material','materials','lengthMin','lengthMax','widthMin','widthMax','sort'].some(key => query.getAll(key).some(value => value.trim()));
   const english = document.documentElement.lang === 'en';
   const first = document.getElementById('initial-choices');
   const groups = [
@@ -75,6 +75,68 @@ function sortCatalogNavigation(values, order, historical = []) {
   ];
   let active = null;
   let macroBack = null;
+  let visualRoot = null, opener = null, showRoot = null;
+  const closeChooser=document.createElement('button'); closeChooser.type='button'; closeChooser.className='initial-close preview-close'; closeChooser.textContent='×';closeChooser.setAttribute('aria-label',english?'Close categories':'Chiudi categorie');layer.append(closeChooser);closeChooser.addEventListener('click',()=>layer.close());
+  const categoryKeys = ['category','categories','subcategory','subcategories','classification'];
+  const measureKeys = ['lengthMin','lengthMax','widthMin','widthMax'];
+  const cataloguePage = '/catalogo/' + (english ? 'index-en.html' : 'index.html');
+  const catalogueAnchor = english ? '#products' : '#prodotti';
+  function destination(params, all = false) {
+    const current = new URLSearchParams(location.search);
+    const selection = source => categoryKeys.map(key =>
+      source.getAll(key).map(value => value.trim()).filter(Boolean).sort());
+    const changed = all || JSON.stringify(selection(params)) !== JSON.stringify(selection(current));
+    const next = new URLSearchParams(params);
+    for (const [key, value] of current) {
+      if (!categoryKeys.includes(key) && !(changed && measureKeys.includes(key))) {
+        next.append(key, value);
+      }
+    }
+    return cataloguePage + (next.size ? '?' + next : '') + (all ? catalogueAnchor : '');
+  }
+
+  function makeAllCard() {
+    const card = document.createElement('a');
+    card.className = 'initial-banner initial-banner--all';
+    const artwork = document.createElement('div');
+    artwork.className = 'initial-banner__catalogue-icon';
+    artwork.setAttribute('aria-hidden', 'true');
+    artwork.textContent = '▦';
+    const text = document.createElement('span');
+    const title = document.createElement('strong');
+    title.textContent = english ? 'Entire catalogue' : 'Tutto il catalogo';
+    text.append(title);
+    card.append(artwork, text);
+    const updateLink = () => { card.href = destination(new URLSearchParams(), true); };
+    updateLink();
+    card.addEventListener('click', () => {
+      updateLink();
+      layer.close();
+    });
+    return card;
+  }
+
+  first?.append(makeAllCard());
+  layer.addEventListener('click', event => {
+    if (event.defaultPrevented) return;
+    const card = event.target.closest('a.initial-banner');
+    if (!card || card.classList.contains('initial-banner--all')) return;
+    const url = new URL(card.href, location.href);
+    const params = new URLSearchParams();
+    for (const [key, value] of url.searchParams) {
+      if (categoryKeys.includes(key)) params.append(key, value);
+    }
+    if (params.size) card.href = destination(params);
+  });
+  // Motion does not delay navigation or focus. Cancel any previous view animation.
+  let entryMotion = null;
+  function animateEntry(target, direction = 0) {
+    entryMotion?.cancel(); entryMotion = null;
+    if (!layer.open || !target || typeof target.animate !== 'function' ||
+        (typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches)) return;
+    entryMotion = target.animate([{ opacity: .82, transform: direction ? 'translateX('+ (direction * 12) +'px)' : 'translateY(6px)' },
+        { opacity: 1, transform: 'none' }], { duration: 180, easing: 'cubic-bezier(.2,.7,.25,1)' });
+  }
   const overflow = document.documentElement.style.overflow;
   function reset(focus = true) {
     if (!active) return;
@@ -85,7 +147,7 @@ function sortCatalogNavigation(values, order, historical = []) {
     layer.classList.remove('crafts-open');
     layer.scrollTop = 0;
     active = null;
-    if (focus) previous.trigger.focus({preventScroll:true});
+    if (focus) { previous.trigger.focus({preventScroll:true}); animateEntry(first,-1); }
   }
   for (const group of groups) {
     group.panel = document.getElementById(`${group.key}-choices`);
@@ -97,21 +159,23 @@ function sortCatalogNavigation(values, order, historical = []) {
       first.hidden = true; group.panel.hidden = false;
       group.trigger.setAttribute('aria-expanded','true');
       layer.classList.add('crafts-open'); layer.scrollTop = 0;
-      group.back.focus({preventScroll:true});
+      group.back.focus({preventScroll:true}); animateEntry(group.panel,1);
     });
     group.back.addEventListener('click', () => { if (!group.backFromCategory?.()) reset(); });
     group.panel.querySelectorAll('small').forEach(el => el.textContent = english ? 'Open catalogue' : 'Apri catalogo');
   }
   layer.addEventListener('cancel', event => { if (macroBack && macroBack()) {event.preventDefault(); return;} if (active) {event.preventDefault(); if (!active.backFromCategory?.()) reset();} });
   layer.addEventListener('close', () => {
+    entryMotion?.cancel(); entryMotion=null;
     if(macroBack)while(macroBack(false)){};
     active?.backFromCategory?.(false);
     reset(false); document.documentElement.style.overflow = overflow;
     const title = document.querySelector('main h1');
-    if (title) {title.setAttribute('tabindex','-1');title.focus({preventScroll:true});}
+    if(opener){opener.focus({preventScroll:true});opener=null;}else if (title) {title.setAttribute('tabindex','-1');title.focus({preventScroll:true});}
   });
-  function open() {layer.showModal();document.documentElement.style.overflow='hidden';groups[0].trigger.focus({preventScroll:true});}
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded',open,{once:true}); else open();
+  function open(trigger=null) {if(layer.open)return;opener=trigger;showRoot?.(Boolean(trigger));layer.showModal();document.documentElement.style.overflow='hidden';const view=visualRoot||first;(view.querySelector('a')||closeChooser).focus({preventScroll:true});animateEntry(view);}
+  document.querySelectorAll('[data-explore-categories]').forEach(button=>button.addEventListener('click',()=>open(button)));
+  if(!hasSelection && location.hash !== catalogueAnchor){if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded',()=>open(),{once:true});else open();}
   function photo(image, rows) {
     const candidates = rows.filter(p => typeof (p.coverImage640 || p.coverImage) === 'string' && (p.coverImage640 || p.coverImage).startsWith('/catalogo/products/media/'));
     if (!image || !candidates.length) return;
@@ -156,11 +220,11 @@ function sortCatalogNavigation(values, order, historical = []) {
       const back=document.createElement('button');back.type='button';back.className='macro-navigation-back';back.textContent=english?'← Back':'← Indietro';
       const heading=document.createElement('h2');heading.id='macro-navigation-heading';panel.setAttribute('aria-labelledby',heading.id);
       header.append(back,heading);const grid=document.createElement('div');grid.className='craft-grid';panel.append(header,grid);
-      const stack=[];const ordered=sortCatalogNavigation(knownCategories,options.categoryOrder,['Tappeti']);
-      const visible=ordered.filter(category=>catalogNavigationCategory(category,navigation).showEntry);
+      const stack=[];const viewCache=new WeakMap();let rootScroll=0;const ordered=sortCatalogNavigation(knownCategories,options.categoryOrder,['Tappeti']);
+      let visibility = "showEntry";
       const union=keys=>products.filter(product=>categories(product).some(category=>keys.includes(category)));
       const visibleSubtypes=(category,rows)=>sortCatalogNavigation(rows.flatMap(product=>subcategories(product,category)),options.subcategoryOrderByCategory?.[category])
-        .filter(subtype=>catalogNavigationSubcategory(category,subtype,navigation).showEntry);
+        .filter(subtype=>catalogNavigationSubcategory(category,subtype,navigation)[visibility]);
       const categoryShowAll=category=>navigation.categories[category]?.showAll!==false;
       const appendTiles=(target,tiles,allCard,position)=>{
         if(allCard)tiles.splice(position===undefined?tiles.length:Math.min(position,tiles.length),0,allCard);
@@ -169,12 +233,11 @@ function sortCatalogNavigation(values, order, historical = []) {
       function makeCard(label, rows, keys, subtype, action) {
         const card=document.createElement('a');card.className='initial-banner';const params=new URLSearchParams();
         if(subtype)params.set('classification',JSON.stringify([keys[0],subtype]));else keys.forEach(key=>params.append('category',key));
-        if(keys.length)card.href=`/catalogo/${english?'index-en.html':'index.html'}?${params}`;
+        if (keys.length) card.href = destination(params);
         if(action){card.setAttribute('role','button');card.tabIndex=0;card.addEventListener('click',event=>{event.preventDefault();action(card);});card.addEventListener('keydown',event=>{if(event.key===' '){event.preventDefault();action(card);}});}
-        const image=document.createElement('img');image.alt='';image.hidden=true;photo(image,rows);
+        const image=document.createElement('img');image.alt='';image.className='entry-reserved-photo';image.hidden=true;photo(image,rows);
         const text=document.createElement('span');const title=document.createElement('strong');title.textContent=label;
-        const count=document.createElement('small');count.textContent=`${rows.length} ${english?(rows.length===1?'piece':'pieces'):(rows.length===1?'pezzo':'pezzi')}`;
-        text.append(title,count);card.append(image,text);return card;
+        text.append(title);card.append(image,text);return card;
       }
       const categoryView=(category,label)=>target=>{
         const rows=union([category]);
@@ -185,13 +248,26 @@ function sortCatalogNavigation(values, order, historical = []) {
         const allCard=rows.length&&categoryShowAll(category)?makeCard(english?`All ${label}`:`Tutti: ${label}`,rows,[category]):null;
         appendTiles(target,tiles,allCard,navigation.categories[category]?.allPosition);
       };
-      function display(view,trigger){stack.push({view,trigger,triggerLabel:trigger.querySelector('strong').textContent});render();back.focus({preventScroll:true});}
+      function display(view,trigger){
+        const previous=stack.at(-1); if(previous)previous.scroll=layer.scrollTop;else rootScroll=layer.scrollTop;
+        let entry=viewCache.get(trigger);if(!entry){entry={view,trigger,triggerLabel:trigger.querySelector('strong').textContent,scroll:0,cards:null};viewCache.set(trigger,entry);}stack.push(entry);
+        render();back.focus({preventScroll:true});animateEntry(grid,1);
+      }
       function render(){
-        const current=stack.at(-1);root.hidden=Boolean(current);panel.hidden=!current;layer.classList.toggle('crafts-open',Boolean(current));layer.scrollTop=0;
-        if(current){heading.textContent=current.view.label;grid.replaceChildren();current.view.render(grid);if(!grid.children.length){const empty=document.createElement('p');empty.setAttribute('role','status');empty.textContent=english?'No products available in this group.':'Nessun prodotto disponibile in questo gruppo.';grid.append(empty);}}
+        const current=stack.at(-1);root.hidden=Boolean(current);panel.hidden=!current;layer.classList.toggle('crafts-open',Boolean(current));
+        if(current){
+          heading.textContent=current.view.label;
+          if(current.cards)grid.replaceChildren(...current.cards);
+          else {grid.replaceChildren();current.view.render(grid);if(!grid.children.length){const empty=document.createElement('p');empty.setAttribute('role','status');empty.textContent=english?'No products available in this group.':'Nessun prodotto disponibile in questo gruppo.';grid.append(empty);}current.cards=Array.from(grid.children);}
+        }else grid.replaceChildren();
+        layer.scrollTop=current?current.scroll:rootScroll;
       }
       function categoryCard(category){const label=categoryLabel(category);const rows=union([category]);const opensPanel=categoryShowAll(category)||visibleSubtypes(category,rows).length>0;return makeCard(label,rows,[category],null,opensPanel?trigger=>display({label,render:categoryView(category,label)},trigger):undefined);}
-      for(const macro of navigation.macros.filter(item=>item.showEntry)){
+      function buildRoot(filterMode) {
+        visibility = filterMode ? "showFilter" : "showEntry";
+        const visible = ordered.filter(category => catalogNavigationCategory(category, navigation)[visibility]);
+        root.replaceChildren();
+      for(const macro of navigation.macros.filter(item=>item[visibility])){
         const label=english?macro.nameEn:macro.nameIt;
         const keys=visible.filter(category=>catalogNavigationCategory(category,navigation).macroId===macro.id);const rows=union(keys);
         const populatedKeys=keys.filter(category=>union([category]).length>0);
@@ -207,12 +283,15 @@ function sortCatalogNavigation(values, order, historical = []) {
           appendTiles(target,tiles,allCard,macro.allPosition);
         }},trigger)));
       }
+      root.append(makeAllCard());
       for(const category of visible.filter(key=>!catalogNavigationCategory(key,navigation).macroId))if(union([category]).length)root.append(categoryCard(category));
-      if(!root.children.length){const empty=document.createElement('p');empty.textContent=english?'No groups available. Press Escape for the catalogue.':'Nessun gruppo disponibile. Premi Esc per il catalogo.';root.append(empty);}
-      macroBack=(focus=true)=>{if(!stack.length)return false;const previous=stack.pop();render();if(focus){const container=stack.length?grid:root;const destination=previous.trigger.isConnected?previous.trigger:[...container.querySelectorAll('a')].find(card=>card.querySelector('strong').textContent===previous.triggerLabel);(destination||container.querySelector('a')||back).focus({preventScroll:true});}return true;};
+      }
+      showRoot = buildRoot;
+      buildRoot(Boolean(opener));
+      macroBack=(focus=true)=>{if(!stack.length)return false;const previous=stack.pop();render();if(focus){const container=stack.length?grid:root;const destination=previous.trigger.isConnected?previous.trigger:[...container.querySelectorAll('a')].find(card=>card.querySelector('strong').textContent===previous.triggerLabel);(destination||container.querySelector('a')||back).focus({preventScroll:true});animateEntry(container,-1);}return true;};
       back.addEventListener('click',()=>macroBack());
       reset(false);first.hidden=true;for(const group of groups)group.panel.hidden=true;
-      layer.append(root,panel);root.hidden=false;root.querySelector('a')?.focus({preventScroll:true});
+      layer.append(root,panel);visualRoot=root;root.hidden=false;if(layer.open){root.querySelector('a')?.focus({preventScroll:true});animateEntry(root);}
       return;
     }
     for (const group of groups) {
@@ -264,7 +343,7 @@ function sortCatalogNavigation(values, order, historical = []) {
         craftChildren.forEach(card=>{card.hidden=true;});craftRoots.forEach(card=>{card.hidden=false;});
         previous.setAttribute('aria-expanded','false');
         if(craftHeading)craftHeading.textContent=originalCraftHeading;
-        layer.scrollTop=0;if(focus)previous.focus({preventScroll:true});return true;
+        layer.scrollTop=0;if(focus){previous.focus({preventScroll:true});animateEntry(grid,-1);}return true;
       };
       for(const category of group.categories) {
         const categoryRows=rows.filter(product=>categories(product).includes(category));
@@ -286,7 +365,7 @@ function sortCatalogNavigation(values, order, historical = []) {
           if(all){all.setAttribute('data-entry-kind','category-all');categoryChildren.push(all);}
           for(const card of categoryChildren){card.hidden=true;craftChildren.push(card);}
           categoryCard.setAttribute('role','button');categoryCard.setAttribute('aria-expanded','false');
-          const openCategory=event=>{event.preventDefault();selectedCraft=categoryCard;craftRoots.forEach(card=>{card.hidden=true;});craftChildren.forEach(card=>{card.hidden=!categoryChildren.includes(card);});categoryCard.setAttribute('aria-expanded','true');if(craftHeading)craftHeading.textContent=categoryLabel(category);layer.scrollTop=0;group.back.focus({preventScroll:true});};
+          const openCategory=event=>{event.preventDefault();selectedCraft=categoryCard;craftRoots.forEach(card=>{card.hidden=true;});craftChildren.forEach(card=>{card.hidden=!categoryChildren.includes(card);});categoryCard.setAttribute('aria-expanded','true');if(craftHeading)craftHeading.textContent=categoryLabel(category);layer.scrollTop=0;group.back.focus({preventScroll:true});animateEntry(grid,1);};
           categoryCard.addEventListener('click',openCategory);
           categoryCard.addEventListener('keydown',event=>{if(event.key===' ')openCategory(event);});
         }

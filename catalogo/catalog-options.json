@@ -231,6 +231,7 @@
         "macroId": "nomad",
         "showEntry": true,
         "showFilter": true,
+        "showAll": false,
         "subcategories": {}
       },
       "Papier-mâché": {
@@ -297,6 +298,7 @@
         "macroId": "craft",
         "showEntry": true,
         "showFilter": true,
+        "showAll": false,
         "subcategories": {}
       },
       "Senza categoria": {

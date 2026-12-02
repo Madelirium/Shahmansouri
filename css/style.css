@@ -361,6 +361,30 @@ img {
   opacity: 0.65;
 }
 
+@media (min-width: 769px) {
+  .nav .dropdown > .nav-parent {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    cursor: pointer;
+  }
+
+  .nav .dropdown > .nav-parent::after {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border: solid currentColor;
+    border-width: 0 2px 2px 0;
+    transform: translateY(-2px) rotate(45deg);
+  }
+
+  .nav .dropdown:hover > .nav-parent::after,
+  .nav .dropdown.is-open > .nav-parent::after,
+  .nav .dropdown:focus-within > .nav-parent::after {
+    transform: translateY(2px) rotate(225deg);
+  }
+}
+
 .nav .submenu {
   display: none;
   position: absolute;

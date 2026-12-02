@@ -259,7 +259,7 @@ const catalogI18n = isEnglishCatalog
             material: "Material",
             widthDesired: "Desired width",
             lengthDesired: "Desired length",
-            results: (filtered, total) => `${filtered} results out of ${total}`,
+            results: (filtered, total) => `${filtered} ${filtered === 1 ? "result" : "results"} out of ${total}`,
             emptyCatalog: "The online catalog is being updated.",
             noMatch: "No product matches the selected filters. Try removing some of them.",
             unavailable: "The catalog is currently unavailable.",
@@ -305,7 +305,7 @@ const catalogI18n = isEnglishCatalog
             material: "Materiale",
             widthDesired: "Larghezza desiderata",
             lengthDesired: "Lunghezza desiderata",
-            results: (filtered, total) => `${filtered} risultati su ${total}`,
+            results: (filtered, total) => `${filtered} ${filtered === 1 ? "risultato" : "risultati"} su ${total}`,
             emptyCatalog: "Il catalogo online è in aggiornamento.",
             noMatch: "Nessun prodotto corrisponde ai filtri selezionati. Prova a rimuoverne qualcuno.",
             unavailable: "Il catalogo non è disponibile in questo momento.",
@@ -1313,7 +1313,7 @@ function renderActiveFilters(filters) {
 
     activeFilters.innerHTML = chips.length
         ? `${chips.map((chip) => `<span class="filter-chip">${escapeCatalogHtml(chip)}</span>`).join("")}
-           <button type="button" class="active-filters__reset" data-active-reset-filters data-track="click_clear_filters">${catalogI18n.labels.clearFilters}</button>`
+           <button type="button" class="active-filters__reset" data-active-reset-filters data-track="click_clear_filters">${isEnglishCatalog ? "Show all" : "Mostra tutto"}</button>`
         : "";
 }
 
@@ -1395,14 +1395,7 @@ function updateFromQuickFilters() {
         searchInput.value = quickSearchInput.value;
     }
 
-    const preserveCanonicalCategory = quickCategorySelect instanceof HTMLSelectElement
-        && catalogUnmatchedUrlFilters.categories.length === 1
-        && getClassificationCategoryLabel(catalogUnmatchedUrlFilters.categories[0]) === quickCategorySelect.value;
-    if (quickCategorySelect instanceof HTMLSelectElement && quickCategorySelect.value && !preserveCanonicalCategory) {
-        catalogClassificationPairs = [];
-        catalogUnmatchedUrlFilters = { categories: [], subcategories: [] };
-    }
-    if (!preserveCanonicalCategory) setQuickCheckboxFilter("categories", quickCategorySelect instanceof HTMLSelectElement ? quickCategorySelect.value : "");
+    // The visual category chooser is the sole category selector in this prototype. Search and size do not clear classification.
     if (quickMaterialSelect instanceof HTMLSelectElement) {
         setQuickCheckboxFilter("materials", quickMaterialSelect.value);
     }
@@ -1481,7 +1474,7 @@ function renderNoResultsState() {
             <h3>${catalogI18n.labels.noResultsTitle}</h3>
             <p>${catalogI18n.labels.noResultsText}</p>
             <div class="catalog-empty__actions">
-                <button type="button" class="button button-secondary" data-empty-reset-filters data-track="click_clear_filters">${catalogI18n.labels.clearFilters}</button>
+                <button type="button" class="button button-secondary" data-empty-reset-filters data-track="click_clear_filters">${isEnglishCatalog ? "Show all" : "Mostra tutto"}</button>
                 <a class="button button-primary" href="${getCatalogWhatsappUrl()}" target="_blank" rel="noopener" data-track="click_catalog_no_results_contact">${catalogI18n.labels.whatsappCta}</a>
             </div>
         </div>
@@ -1640,9 +1633,23 @@ function renderCatalog(preserveVisibleCount = false) {
     syncQuickFilters(filters);
     syncQuickSortControl();
 
-    resultsCount.textContent = catalogI18n.labels.results(filteredProducts.length, catalogProducts.length);
+    const countLabel = catalogI18n.labels.results(filteredProducts.length, catalogProducts.length);
+    const contextLabels = [
+        ...filters.categories.map(getClassificationCategoryLabel),
+        ...(filters.classificationPairs || []).map(getClassificationPairLabel),
+        ...filters.subcategories
+    ];
+    const context = [...new Set(contextLabels)].join(" / ")
+        || (isEnglishCatalog ? "Entire catalogue" : "Tutto il catalogo");
+    resultsCount.textContent = countLabel;
+    if (document.body.hasAttribute("data-explore-prototype")) {
+        const locationLabel = document.createElement("span");
+        locationLabel.className = "catalog-toolbar__context";
+        locationLabel.textContent = context;
+        resultsCount.replaceChildren(countLabel, locationLabel);
+    }
     if (quickResultsCount) {
-        quickResultsCount.textContent = catalogI18n.labels.results(filteredProducts.length, catalogProducts.length);
+        quickResultsCount.textContent = countLabel;
     }
     const imageLayout = getCatalogImageLayout();
     if (preserveVisibleCount) {
@@ -1953,29 +1960,7 @@ if (quickResetButton) {
 }
 
 if (quickMeasuresToggle) {
-    const measuresControl = quickMeasuresToggle.closest(".catalog-quick-measures");
-    let closeMeasuresTimer;
-    measuresControl?.addEventListener("mouseenter", () => {
-        clearTimeout(closeMeasuresTimer);
-        if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
-            setQuickMeasuresOpen(true);
-            setQuickCategoryOpen(false);
-            setQuickSortOpen(false);
-        }
-    });
-    measuresControl?.addEventListener("mouseleave", () => {
-        closeMeasuresTimer = setTimeout(() => {
-            if (!measuresControl.contains(document.activeElement)) setQuickMeasuresOpen(false);
-        }, 200);
-    });
-    quickMeasuresToggle.addEventListener("click", (event) => {
-        if (event.detail > 0 && window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
-            setQuickMeasuresOpen(true);
-            setQuickCategoryOpen(false);
-            setQuickSortOpen(false);
-            return;
-        }
-
+    quickMeasuresToggle.addEventListener("click", () => {
         const isOpen = quickMeasuresToggle.getAttribute("aria-expanded") === "true";
         setQuickMeasuresOpen(!isOpen, !isOpen);
         if (!isOpen) {

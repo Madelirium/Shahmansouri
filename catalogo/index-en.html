@@ -34,18 +34,18 @@
     }
     </script>
     <link rel="preload" href="../css/style.css" as="style">
-    <link rel="preload" href="catalogo.css?v=7" as="style">
+    <link rel="preload" href="catalogo.css?v=12" as="style">
     <link rel="stylesheet" href="../css/style.css">
     <link rel="stylesheet" href="../css/responsive.css">
-    <link rel="stylesheet" href="catalogo.css?v=7">
+    <link rel="stylesheet" href="catalogo.css?v=12">
     <script src="../js/analytics.js" defer></script>
     <script src="../js/main.js" defer></script>
     <script src="classification.js?v=2" defer></script>
-<script src="catalogo.js?v=9" defer></script>
-<link rel="stylesheet" href="ingresso.css?v=2">
-<script src="ingresso.js?v=9" defer></script>
+<script src="catalogo.js?v=13" defer></script>
+<link rel="stylesheet" href="ingresso.css?v=5">
+<script src="ingresso.js?v=12" defer></script>
 </head>
-<body>
+<body data-explore-prototype>
     <div class="page">
     <header class="site-header">
         <div class="header">
@@ -171,9 +171,9 @@
           <form class="catalog-quick-filters" data-quick-filters aria-label="Quick catalog filters">
             <label class="catalog-quick-filters__field catalog-quick-filters__field--search">
               <span>Search</span>
-              <input type="search" data-quick-search placeholder="Ex. Tabriz, runner, living room">
+              <input type="search" aria-label="Search products" data-quick-search placeholder="Ex. Tabriz, runner, living room">
             </label>
-            <div class="catalog-quick-filters__field catalog-quick-category">
+            <div class="catalog-quick-filters__field catalog-quick-category"><button type="button" class="explore-category-button" data-explore-categories aria-haspopup="dialog">Explore categories</button>
               <span>Type</span>
               <button type="button" class="catalog-quick-category__toggle" data-quick-category-toggle aria-expanded="false" aria-controls="quick-category-panel">All types</button>
               <div id="quick-category-panel" class="catalog-quick-category__panel" data-quick-category-panel role="listbox" aria-label="Type" hidden></div>
@@ -186,17 +186,17 @@
                 <option value="Oggetto decorativo">Decorative object</option>
               </select>
             </div>
-            <div class="catalog-quick-filters__field catalog-quick-measures__unit-selector">
+            
+            <div class="catalog-quick-filters__field catalog-quick-measures">
+              <span>Size</span>
+              <button type="button" class="catalog-quick-measures__toggle" data-quick-measures-toggle aria-expanded="false" aria-controls="quick-measures-panel">Size</button>
+              <div id="quick-measures-panel" class="catalog-quick-measures__panel" data-quick-measures-panel hidden><div class="catalog-quick-filters__field catalog-quick-measures__unit-selector">
               <span>Unit</span>
               <div class="catalog-quick-measures__unit-buttons" role="group" aria-label="Measurement unit">
                 <button type="button" class="is-active" data-quick-measure-unit="cm" aria-pressed="true">cm</button>
                 <button type="button" data-quick-measure-unit="in" aria-pressed="false">in</button>
               </div>
             </div>
-            <div class="catalog-quick-filters__field catalog-quick-measures">
-              <span>Size</span>
-              <button type="button" class="catalog-quick-measures__toggle" data-quick-measures-toggle aria-expanded="false" aria-controls="quick-measures-panel">Size</button>
-              <div id="quick-measures-panel" class="catalog-quick-measures__panel" data-quick-measures-panel hidden>
                 <div class="catalog-quick-measures__dimensions">
                 <div class="catalog-quick-measures__dimension">
                 <div class="catalog-quick-measures__row">
@@ -226,16 +226,16 @@
                 <button type="button" class="catalog-quick-sort__option" data-quick-sort-option="name-asc" role="option" aria-selected="false">A-Z</button>
                 <button type="button" class="catalog-quick-sort__option" data-quick-sort-option="name-desc" role="option" aria-selected="false">Z-A</button>
               </div>
-              <select data-quick-sort hidden aria-hidden="true" tabindex="-1">
+              <label class="explore-sort-label">Sort<select data-quick-sort aria-label="Sort products">
                 <option value="newest">Most recent</option>
                 <option value="oldest">Oldest</option>
                 <option value="size-desc">Largest</option>
                 <option value="size-asc">Smallest</option>
                 <option value="name-asc">A-Z</option>
                 <option value="name-desc">Z-A</option>
-              </select>
+              </select></label>
             </div>
-            <button type="button" class="catalog-quick-filters__reset" data-quick-reset>Clear filters</button>
+            <button type="button" class="catalog-quick-filters__reset" data-quick-reset>Show all</button>
             <p class="catalog-quick-filters__count" data-quick-results-count aria-live="polite"></p>
           </form>
           <div class="catalog-toolbar">
