@@ -1,12 +1,12 @@
 {
   "categories": [
     "Maiolica",
-    "Cesellatura",
-    "Kilim",
     "Khatam",
+    "Kilim",
+    "Papier-mâché",
     "Miniatura",
     "Etnici",
-    "Papier-mâché",
+    "Cesellatura",
     "Senza categoria",
     "Tappeti"
   ],
@@ -21,14 +21,19 @@
       "Statua",
       "Vaso"
     ],
-    "Cesellatura": [],
-    "Kilim": [],
     "Khatam": [
       "Altri oggetti",
       "Astucci",
       "Cofanetti",
       "Miniatura",
       "Pipa",
+      "Scatole"
+    ],
+    "Kilim": [],
+    "Papier-mâché": [
+      "Astucci",
+      "Miniatura",
+      "Oggetti decorativi",
       "Scatole"
     ],
     "Miniatura": [],
@@ -39,17 +44,12 @@
       "Qashoqdan",
       "Sofreh"
     ],
-    "Papier-mâché": [
-      "Astucci",
-      "Miniatura",
-      "Oggetti decorativi",
-      "Scatole"
-    ],
+    "Cesellatura": [],
     "Senza categoria": [],
     "Tappeti": [
+      "Persiani e Orientali",
       "Fini & Seta",
       "Gabbeh",
-      "Persiani e Orientali",
       "Vecchi & Antichi"
     ]
   },

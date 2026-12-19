@@ -95,7 +95,16 @@ function sortCatalogNavigation(values, order, historical = []) {
     return cataloguePage + (next.size ? '?' + next : '') + (all ? catalogueAnchor : '');
   }
 
-  function makeAllCard() {
+  function appendProductCount(target, count) {
+    const label = document.createElement('small');
+    label.className = 'initial-banner__product-count';
+    label.textContent = english
+      ? (count === 1 ? '1 product' : count + ' products')
+      : (count === 1 ? '1 prodotto' : count + ' prodotti');
+    target.append(label);
+  }
+
+  function makeAllCard(count) {
     const card = document.createElement('a');
     card.className = 'initial-banner initial-banner--all';
     const artwork = document.createElement('div');
@@ -106,6 +115,7 @@ function sortCatalogNavigation(values, order, historical = []) {
     const title = document.createElement('strong');
     title.textContent = english ? 'Entire catalogue' : 'Tutto il catalogo';
     text.append(title);
+    if (count !== undefined) appendProductCount(text, count);
     card.append(artwork, text);
     const updateLink = () => { card.href = destination(new URLSearchParams(), true); };
     updateLink();
@@ -237,7 +247,9 @@ function sortCatalogNavigation(values, order, historical = []) {
         if(action){card.setAttribute('role','button');card.tabIndex=0;card.addEventListener('click',event=>{event.preventDefault();action(card);});card.addEventListener('keydown',event=>{if(event.key===' '){event.preventDefault();action(card);}});}
         const image=document.createElement('img');image.alt='';image.className='entry-reserved-photo';image.hidden=true;photo(image,rows);
         const text=document.createElement('span');const title=document.createElement('strong');title.textContent=label;
-        text.append(title);card.append(image,text);return card;
+        text.append(title);
+        if (visibility === "showFilter") appendProductCount(text, rows.length);
+        card.append(image,text);return card;
       }
       const categoryView=(category,label)=>target=>{
         const rows=union([category]);
@@ -267,6 +279,15 @@ function sortCatalogNavigation(values, order, historical = []) {
         visibility = filterMode ? "showFilter" : "showEntry";
         const visible = ordered.filter(category => catalogNavigationCategory(category, navigation)[visibility]);
         root.replaceChildren();
+        const search = new URLSearchParams(location.search);
+        if (filterMode && (search.get('search')?.trim() || search.get('q')?.trim())) {
+          const note = document.createElement('p');
+          note.className = 'catalog-count-note';
+          note.textContent = english
+            ? 'Counts include all products in each category. Your search still applies.'
+            : 'I conteggi includono tutti i prodotti della categoria. La ricerca rimane attiva.';
+          root.append(note);
+        }
       for(const macro of navigation.macros.filter(item=>item[visibility])){
         const label=english?macro.nameEn:macro.nameIt;
         const keys=visible.filter(category=>catalogNavigationCategory(category,navigation).macroId===macro.id);const rows=union(keys);
@@ -283,7 +304,7 @@ function sortCatalogNavigation(values, order, historical = []) {
           appendTiles(target,tiles,allCard,macro.allPosition);
         }},trigger)));
       }
-      root.append(makeAllCard());
+      root.append(makeAllCard(filterMode ? products.length : undefined));
       for(const category of visible.filter(key=>!catalogNavigationCategory(key,navigation).macroId))if(union([category]).length)root.append(categoryCard(category));
       }
       showRoot = buildRoot;

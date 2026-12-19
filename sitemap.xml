@@ -1948,4 +1948,52 @@
     <loc>https://shahmansouri.com/catalogo/products/turkmeno-khorjin-100x52.html</loc>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://shahmansouri.com/catalogo/products/miniatura-dipinto-iran.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://shahmansouri.com/catalogo/products/miniatura-en-dipinto-persia.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shahmansouri.com/catalogo/products/miniatura-en-iran-dipinto.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shahmansouri.com/catalogo/products/miniatura-persia-dipinto.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://shahmansouri.com/catalogo/products/miniatura-persian-en.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shahmansouri.com/catalogo/products/miniatura-persian-shah-en.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shahmansouri.com/catalogo/products/miniatura-persiana-it.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://shahmansouri.com/catalogo/products/miniatura-persiana-old-en.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shahmansouri.com/catalogo/products/miniatura-persiana-shah-it.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://shahmansouri.com/catalogo/products/miniatura-persiana-vecchio.html</loc>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://shahmansouri.com/catalogo/products/miniatura-picture-shah-en.html</loc>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://shahmansouri.com/catalogo/products/miniatura-shah-persia-it.html</loc>
+    <priority>0.7</priority>
+  </url>
 </urlset>

@@ -76,7 +76,7 @@
 #catalog-initial-layer>.initial-banners{padding-top:0}
 #catalog-initial-layer .preview-close{position:absolute;top:2px;right:5px;margin:0}
 #catalog-initial-layer .craft-header h2{overflow-wrap:anywhere;min-width:0}
-#catalog-initial-layer .initial-banner small { display:none; }
+#catalog-initial-layer .initial-banner small:not(.initial-banner__product-count) { display:none; }
 #catalog-initial-layer .initial-banner__catalogue-icon {
   display:grid;
   place-items:center;

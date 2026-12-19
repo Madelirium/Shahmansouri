@@ -483,14 +483,6 @@ function setupDesktopDropdowns() {
       }
     });
 
-    dropdown.addEventListener('focusin', function () {
-      if (!isDesktopViewport()) {
-        return;
-      }
-
-      setExpanded(true);
-    });
-
     dropdown.addEventListener('focusout', function () {
       if (!isDesktopViewport()) {
         return;

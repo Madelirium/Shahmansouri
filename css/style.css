@@ -1749,3 +1749,15 @@ html[lang="en"] .nav-mobile-toggle[aria-expanded="true"]::after {
     transition: none !important;
   }
 }
+
+@media (min-width: 769px) {
+  .nav .dropdown:not(.is-open) > .submenu { display: none; }
+  .nav .dropdown:not(.is-open) > .nav-parent::after {
+    transform: translateY(-2px) rotate(45deg);
+  }
+}
+.catalog-count-note {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: #5b2f11;
+}

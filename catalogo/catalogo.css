@@ -1985,3 +1985,11 @@ body[data-explore-prototype] .catalog-toolbar__context {
     font-size: 16px;
   }
 }
+
+@media (min-width: 769px) {
+  /* Keep the site navigation above the sticky catalog controls. */
+  .site-header {
+    position: relative;
+    z-index: 27;
+  }
+}

@@ -1474,7 +1474,7 @@ function renderNoResultsState() {
             <h3>${catalogI18n.labels.noResultsTitle}</h3>
             <p>${catalogI18n.labels.noResultsText}</p>
             <div class="catalog-empty__actions">
-                <button type="button" class="button button-secondary" data-empty-reset-filters data-track="click_clear_filters">${isEnglishCatalog ? "Show all" : "Mostra tutto"}</button>
+                <button type="button" class="button button-secondary" data-empty-reset-filters data-track="click_clear_filters">${isEnglishCatalog ? "Clear filters" : "Azzera filtri"}</button>
                 <a class="button button-primary" href="${getCatalogWhatsappUrl()}" target="_blank" rel="noopener" data-track="click_catalog_no_results_contact">${catalogI18n.labels.whatsappCta}</a>
             </div>
         </div>
