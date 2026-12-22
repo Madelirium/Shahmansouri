@@ -9,7 +9,7 @@
     "Cesellatura",
     "Senza categoria",
     "Tappeti",
-    "Gioielli"
+    "Silver & Esclusivi"
   ],
   "subcategoriesByCategory": {
     "Maiolica": [
@@ -53,7 +53,7 @@
       "Gabbeh",
       "Vecchi & Antichi"
     ],
-    "Gioielli": []
+    "Silver & Esclusivi": []
   },
   "materials": [
     "Ceramica",
@@ -86,7 +86,8 @@
     "Cesellatura": "Metal chasing",
     "Miniatura": "Miniature",
     "Kilim": "Kilim",
-    "Etnici": "Etnici"
+    "Etnici": "Etnici",
+    "Silver & Esclusivi": "Silver & Exclusives"
   },
   "subcategoryLabelsEn": {
     "Miniatura": "Miniature",
@@ -128,7 +129,8 @@
     },
     "Etnici": {
       "Kilim & Etnici": "Kilim & Etnici"
-    }
+    },
+    "Silver & Esclusivi": {}
   },
   "catalogNavigation": {
     "version": 2,
@@ -334,6 +336,13 @@
             "showFilter": true
           }
         }
+      },
+      "Silver & Esclusivi": {
+        "macroId": "craft",
+        "showEntry": true,
+        "showFilter": true,
+        "showAll": false,
+        "subcategories": {}
       }
     }
   },
