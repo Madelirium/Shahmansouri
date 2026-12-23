@@ -407,3 +407,70 @@ function sortCatalogNavigation(values, order, historical = []) {
     }
   }).catch(()=>{/* Existing links and static fallback photos stay usable. */});
 })();
+
+(() => {
+  const panel = document.getElementById('catalog-initial-layer');
+  if (!panel || typeof ResizeObserver !== "function" || typeof MutationObserver !== "function" || panel.querySelector(".trial-top")) return;
+  const en = document.documentElement.lang === 'en';
+  const mobile = matchMedia('(max-width: 899px)');
+  const bar = document.createElement('header');
+  bar.className = 'trial-top';
+  panel.prepend(bar);
+
+  const hint = document.createElement('div');
+  hint.className = 'trial-hint';
+  hint.textContent = en ? 'Scroll for more categories ↓' : 'Scorri per altre categorie ↓';
+  hint.hidden = true;
+  panel.append(hint);
+  const rail = document.createElement('div');
+  rail.className = 'trial-scroll-rail';
+  rail.setAttribute('aria-hidden', 'true');
+  rail.hidden = true;
+  const thumb = document.createElement('span');
+  rail.append(thumb);
+  panel.append(rail);
+  let frame = 0;
+  let backControl = null;
+  let backHeader = null;
+  function refresh() {
+    frame = 0;
+    const close = panel.querySelector('.preview-close');
+    if (close && close.parentElement !== bar) bar.append(close);
+    if (backControl && (!mobile.matches || backHeader.closest('[hidden]'))) {
+      backHeader.prepend(backControl);
+      backControl = backHeader = null;
+    }
+    if (mobile.matches && !backControl) {
+      const back = [...panel.querySelectorAll('.craft-header button')].find(button => !button.closest('[hidden]'));
+      if (back) {
+        const focused = document.activeElement === back;
+        backControl = back;
+        backHeader = back.closest('.craft-header');
+        bar.prepend(back);
+        if (focused) back.focus({ preventScroll: true });
+      }
+    }
+    if (panel.lastElementChild !== hint) panel.append(hint);
+    const scrollRange = panel.scrollHeight - panel.clientHeight;
+    const canScroll = mobile.matches && panel.open && scrollRange > hint.offsetHeight + 4;
+    hint.hidden = !canScroll || scrollRange - panel.scrollTop <= hint.offsetHeight + 4;
+    rail.hidden = !canScroll;
+    if (canScroll) {
+      const length = Math.max(12, 100 * panel.clientHeight / panel.scrollHeight);
+      const progress = Math.min(1, Math.max(0, panel.scrollTop / scrollRange));
+      thumb.style.height = `${length}%`;
+      thumb.style.top = `${progress * (100 - length)}%`;
+    }
+  }
+  function schedule() {
+    if (!frame) frame = requestAnimationFrame(refresh);
+  }
+  panel.addEventListener('scroll', schedule, { passive: true });
+  mobile.addEventListener('change', schedule);
+  new ResizeObserver(schedule).observe(panel);
+  new MutationObserver(schedule).observe(panel, {
+    childList: true, subtree: true, attributes: true, attributeFilter: ['open', 'class', 'hidden']
+  });
+  schedule();
+})();
+
