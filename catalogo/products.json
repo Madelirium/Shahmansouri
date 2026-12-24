@@ -5773,7 +5773,7 @@
     "id": "gabbeh-146x105",
     "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-11-28T16:31:05.502Z",
+    "updatedAt": "2026-12-24T10:08:01.178Z",
     "reviewedAt": "",
     "slug": "gabbeh-146x105",
     "title": "Gabbeh",
@@ -5793,10 +5793,12 @@
     ],
     "subcategories": [
       "Persiani e Orientali",
+      "Etnici",
       "Kilim & Etnici"
     ],
     "subcategoriesEn": [
       "Persiani e Orientali",
+      "Etnics",
       "Kilim & Etnici"
     ],
     "materials": [],
@@ -5862,11 +5864,13 @@
       {
         "category": "Tappeti",
         "subcategories": [
-          "Persiani e Orientali"
+          "Persiani e Orientali",
+          "Etnici"
         ],
         "categoryEn": "Rugs",
         "subcategoriesEn": [
-          "Persiani e Orientali"
+          "Persiani e Orientali",
+          "Etnics"
         ]
       },
       {
@@ -6608,7 +6612,7 @@
     "id": "kashkuli-115x81",
     "classificationSource": "manual",
     "createdAt": "",
-    "updatedAt": "2026-11-28T16:31:05.502Z",
+    "updatedAt": "2026-12-24T10:05:58.224Z",
     "reviewedAt": "",
     "slug": "kashkuli-115x81",
     "title": "Kashkuli",
@@ -6628,10 +6632,12 @@
     ],
     "subcategories": [
       "Persiani e Orientali",
+      "Etnici",
       "Kilim & Etnici"
     ],
     "subcategoriesEn": [
       "Persiani e Orientali",
+      "Etnics",
       "Kilim & Etnici"
     ],
     "materials": [],
@@ -6699,11 +6705,13 @@
       {
         "category": "Tappeti",
         "subcategories": [
-          "Persiani e Orientali"
+          "Persiani e Orientali",
+          "Etnici"
         ],
         "categoryEn": "Rugs",
         "subcategoriesEn": [
-          "Persiani e Orientali"
+          "Persiani e Orientali",
+          "Etnics"
         ]
       },
       {
@@ -21277,17 +21285,36 @@
   },
   {
     "classificationVersion": 2,
-    "categoryAssignments": [],
-    "category": "",
-    "categories": [],
-    "categoryEn": "",
-    "categoriesEn": [],
-    "subcategories": [],
-    "subcategoriesEn": [],
+    "categoryAssignments": [
+      {
+        "category": "Silver & Esclusivi",
+        "subcategories": [
+          "Medaglie"
+        ],
+        "categoryEn": "Silver & Exclusives",
+        "subcategoriesEn": [
+          "Medals"
+        ]
+      }
+    ],
+    "category": "Silver & Esclusivi",
+    "categories": [
+      "Silver & Esclusivi"
+    ],
+    "categoryEn": "Silver & Exclusives",
+    "categoriesEn": [
+      "Silver & Exclusives"
+    ],
+    "subcategories": [
+      "Medaglie"
+    ],
+    "subcategoriesEn": [
+      "Medals"
+    ],
     "unresolvedSubcategories": [],
     "classificationNeedsReview": false,
     "id": "medaglie",
-    "classificationSource": "auto",
+    "classificationSource": "manual",
     "slug": "medaglie",
     "title": "Medaglie",
     "language": "it",
@@ -21366,7 +21393,7 @@
       ]
     ],
     "createdAt": "2026-12-20T16:38:22.611Z",
-    "updatedAt": "2026-12-20T16:38:22.611Z",
+    "updatedAt": "2026-12-24T11:14:12.395Z",
     "reviewedAt": ""
   },
   {

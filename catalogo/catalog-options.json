@@ -50,10 +50,12 @@
     "Tappeti": [
       "Persiani e Orientali",
       "Fini & Seta",
-      "Gabbeh",
+      "Etnici",
       "Vecchi & Antichi"
     ],
-    "Silver & Esclusivi": []
+    "Silver & Esclusivi": [
+      "Medaglie"
+    ]
   },
   "materials": [
     "Ceramica",
@@ -105,7 +107,8 @@
     "Porta Penne": "Pencil Holders",
     "Animale": "Animals",
     "Pipa": "Pipe",
-    "Gabbeh": "Gabbeh"
+    "Gabbeh": "Gabbeh",
+    "Etnici": "Etnics"
   },
   "materialLabelsEn": {
     "Lana": "wool",
@@ -125,12 +128,14 @@
   "aiKnowledgeBySubcategory": {},
   "subcategoryLabelsEnByCategory": {
     "Tappeti": {
-      "Gabbeh": "Gabbeh"
+      "Etnici": "Etnics"
     },
     "Etnici": {
       "Kilim & Etnici": "Kilim & Etnici"
     },
-    "Silver & Esclusivi": {}
+    "Silver & Esclusivi": {
+      "Medaglie": "Medals"
+    }
   },
   "catalogNavigation": {
     "version": 2,
@@ -327,7 +332,7 @@
             "showEntry": true,
             "showFilter": true
           },
-          "Gabbeh": {
+          "Etnici": {
             "showEntry": false,
             "showFilter": true
           },
@@ -341,8 +346,14 @@
         "macroId": "craft",
         "showEntry": true,
         "showFilter": true,
-        "showAll": false,
-        "subcategories": {}
+        "showAll": true,
+        "allPosition": 0,
+        "subcategories": {
+          "Medaglie": {
+            "showEntry": true,
+            "showFilter": true
+          }
+        }
       }
     }
   },
@@ -374,7 +385,7 @@
     "Tappeti": [
       "Persiani e Orientali",
       "Fini & Seta",
-      "Gabbeh",
+      "Etnici",
       "Vecchi & Antichi"
     ]
   }
