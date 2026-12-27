@@ -92,3 +92,26 @@ main a:not(.button) { text-decoration: underline; }
   .hero-art figcaption { font-size: 14px; flex-wrap: wrap; }
 }
 [data-resume][hidden] { display: none; }
+
+
+/* Lettura: contenuti ad alto contrasto dentro la cornice bordeaux. */
+.index, .sources, .book, .chapter-index, .comparative-index {
+  background: #fffaf0;
+  color: #382414;
+}
+.index, .sources, .book { --ink: #382414; --muted: #594637; --blue: #762b21; }
+.book .corpus-search {
+  background: #f6eedc;
+  border: 1px solid #857157;
+  padding: clamp(16px, 3vw, 32px);
+}
+.book-sidebar, .book-intro { color: var(--ink); }
+body > footer, .page > footer { color: #fff1d2; }
+body > footer a, .page > footer a { color: #fff1d2; text-decoration: underline; }
+.index a:not(.button), .sources a:not(.button), .book .source-tools a { text-decoration: underline; }
+.index :focus-visible, .sources :focus-visible, .book :focus-visible,
+body > footer :focus-visible, .page > footer :focus-visible {
+  outline: 3px solid #174b6a;
+  outline-offset: 3px;
+  box-shadow: 0 0 0 2px #fffaf0;
+}

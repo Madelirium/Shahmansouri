@@ -53,6 +53,24 @@
 }
 mark { background: #f3d87c; color: #5b2f11; }
 
+
+.book .reading-position { margin: 0 0 .65rem; color: var(--muted); font-size: .95rem; }
+.book .back-to-results { margin: 0 0 .65rem; }
+.book .back-to-results button {
+  min-height: 44px;
+  padding: 6px 12px;
+  background: var(--paper);
+  border: 1px solid #857157;
+  color: var(--blue);
+}
+.book .result button { min-height: 44px; }
+.book :is(input:not([type="checkbox"]), select) { border-color: #857157; }
+.book #position { text-align: center; }
+@media (max-width: 480px) {
+  .book .pager { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .book .pager #position { grid-column: 1 / -1; grid-row: 2; }
+}
+
 @media (min-width: 851px) {
   .top {
     max-width: 1400px;

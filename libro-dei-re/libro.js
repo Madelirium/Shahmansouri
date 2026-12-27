@@ -46,14 +46,18 @@
   function render(updateHash=true) {
     const v=data[volume]; const p=v.pages[page-1];
     if (!p) return;
-    if(updateHash)history.replaceState(null,'',`#v${v.volume}-p${p.page}`);
+    if(updateHash)history.replaceState(history.state,'',`#v${v.volume}-p${p.page}`);
     bookProgress.save({ ...bookProgress.read(), hash: location.hash });
     $('forget').disabled = false;
     document.querySelector('.notes').open = false;
     $('pageId').textContent=`Volume ${roman[volume]} · ${p.id}`;
-    $('pageTitle').textContent=p.printed?`Pagina ${p.printed}${(p.printedOrigin||'').includes('RIFERIMENTO')?' (rif.)':''}`:`Pagina digitale ${p.page}`;
+    $('pageTitle').textContent = 'Volume ' + roman[volume] + ' · pagina digitale ' + p.page;
+    $('printedPage').hidden = !p.printed;
+    $('printedPage').textContent = p.printed
+      ? 'Pagina a stampa ' + p.printed + ((p.printedOrigin || '').includes('RIFERIMENTO') ? ' (riferimento)' : '') : '';
+    $('backToResults').hidden = !history.state?.fromSearch || !results.length;
     $('pageNumber').value=page;$('pageNumber').max=v.pages.length;$('volumeInfo').textContent=`${v.pages.length} pagine digitali · ${v.year}`;
-    $('position').textContent=`${page} / ${v.pages.length}`;$('prev').disabled=volume===0&&page===1;$('next').disabled=volume===data.length-1&&page===v.pages.length;
+    $('position').textContent='Pagina digitale '+p.page+' di '+v.pages.length;$('prev').disabled=volume===0&&page===1;$('next').disabled=volume===data.length-1&&page===v.pages.length;
     for (const b of $('volumes').querySelectorAll('button'))b.setAttribute('aria-current',String(Number(b.dataset.volume)===volume));
     const stateNames={CONFRONTO_AUTOMATICO_ALTO:'Confronto automatico: alta concordanza',CONFRONTO_AUTOMATICO_DA_RIVEDERE:'Comparazione effettuata · revisione necessaria',OCR_SENZA_CONFRONTO_TESTUALE:'OCR da revisionare',BIANCA_O_COPERTA_RISCONTRO_VISIVO:'Pagina bianca o coperta · riscontro visivo',DECORAZIONE_VERIFICATA:'Pagina decorata · riscontro visivo',WIKISOURCE_SENZA_OCR_DA_VERIFICARE:'Trascrizione da verificare'};
     const reviewNames={REL000020_RISCONTRO_CORPO_VISIVO:"Corpo del testo riscontrato a fronte della scansione",REL000020_RISCONTRO_PUNTUALE:"Riscontro puntuale REL000020 · revisione residua",REL000020_CONFRONTO_GEOMETRICO:"Confronto OCR con righe ordinate · revisione manuale residua",TRASCRIZIONE_VISIVA:'Trascrizione da facsimile',TRASCRIZIONE_VISIVA_TAVOLA:'Errata corrige riscontrato',TRASCRIZIONE_VISIVA_PARZIALE:'Paratesto · riscontro parziale',RISCONTRO_VISIVO_PUNTUALE:'Riscontro visivo puntuale',RISCONTRO_VARIANTE_PUNTUALE:'Variante lessicale riscontrata · revisione residua',RISCONTRO_INDICE_PUNTUALE:'Indice · riscontro puntuale',RISCONTRO_VISIVO_EREDITATO_REL000018:'Riscontro visivo precedente',COLLAZIONE_AUTOMATICA_TRE_FONTI_DA_REVISIONARE:'Tre fonti confrontate · revisione manuale residua',COLLAZIONE_RESIDUA:'Revisione residua'};
@@ -110,13 +114,13 @@
     mark.textContent = text.slice(start, start + query.length);
     element.replaceChildren(text.slice(0, start), mark, text.slice(start + query.length));
   }
-  function drawResults(append=false){if(!append)$('results').replaceChildren();const stop=Math.min(results.length,shown+40);for(let i=shown;i<stop;i++){const h=results[i],item=document.createElement('article');item.className='result';const title=document.createElement('strong');title.textContent=`Volume ${roman[h.v]} · pagina digitale ${h.page}${h.printed?' (p. '+h.printed+')':''}`;const snippet=document.createElement('p');snippet.textContent=h.snippet;highlight(snippet,h.query);const btn=document.createElement('button');btn.type='button';btn.textContent='Apri pagina';btn.onclick = () => {
+  function drawResults(append=false){if(!append)$('results').replaceChildren();const stop=Math.min(results.length,shown+40);for(let i=shown;i<stop;i++){const h=results[i],item=document.createElement('article');item.className='result';const title=document.createElement('strong');title.textContent=`Volume ${roman[h.v]} · pagina digitale ${h.page}${h.printed?' (p. '+h.printed+')':''}`;const snippet=document.createElement('p');snippet.textContent=h.snippet;highlight(snippet,h.query);const btn=document.createElement('button');btn.type='button';btn.textContent='Apri pagina';btn.setAttribute('aria-label','Apri pagina · '+title.textContent);btn.onclick = () => {
       history.replaceState({ result: i, y: btn.getBoundingClientRect().top }, '', '#ricerca');
-      history.pushState(null, '', location.href);
+      history.pushState({ fromSearch: true }, '', location.href);
       choose(h.v, h.page, true);
       highlight($('pageText'), h.query);
     };item.append(title,snippet,btn);$('results').append(item);}shown=stop;$('more').hidden=shown>=results.length;}
-  $('findForm').addEventListener('submit',e=>{e.preventDefault();const q=normalized($('query').value).trim();if(q.length<2)return;const selected=$('searchVolume').value;results=[];for(let i=0;i<data.length;i++){if(selected!=='all'&&Number(selected)!==i)continue;for(const p of data[i].pages){const text=p.text||'';const start=normalized(text).indexOf(q);if(start<0)continue;const from=Math.max(0,start-65),to=Math.min(text.length,start+q.length+95);results.push({query:q,v:i,page:p.page,printed:p.printed,snippet:(from?'…':'')+text.slice(from,to).replace(/\s+/g,' ')+(to<text.length?'…':'')});}}shown=0;$('resultsCount').textContent=`${results.length} pagine trovate`;drawResults();});$('more').addEventListener('click',()=>drawResults(true));
+  $('findForm').addEventListener('submit',e=>{e.preventDefault();const q=normalized($('query').value).trim();if(q.length<2){$('resultsCount').textContent='Scrivi almeno due caratteri.';return;}const selected=$('searchVolume').value;results=[];for(let i=0;i<data.length;i++){if(selected!=='all'&&Number(selected)!==i)continue;for(const p of data[i].pages){const text=p.text||'';const start=normalized(text).indexOf(q);if(start<0)continue;const from=Math.max(0,start-65),to=Math.min(text.length,start+q.length+95);results.push({query:q,v:i,page:p.page,printed:p.printed,snippet:(from?'…':'')+text.slice(from,to).replace(/\s+/g,' ')+(to<text.length?'…':'')});}}shown=0;$('resultsCount').textContent=results.length === 0 ? 'Nessuna pagina trovata. Prova un’altra parola o cerca in tutti i volumi.' : results.length === 1 ? '1 pagina trovata' : results.length + ' pagine trovate';drawResults();});$('more').addEventListener('click',()=>drawResults(true));
   const illustrationIndex=$('illustrationIndex');
   const grouped=new Map();
   for(const record of window.PIZZI_ILLUSTRATIONS||[]){
@@ -138,7 +142,11 @@
     if(hash) choose(Number(hash[1])-1,Number(hash[2]));
     else if(!location.hash) choose(0,firstText(0));
   }
+  $('returnToSearch').addEventListener('click', () => {
+    if (history.state?.fromSearch && results.length) history.back();
+  });
   window.addEventListener('popstate', event => {
+    $('backToResults').hidden = !event.state?.fromSearch || !results.length;
     if (event.state?.result != null) {
       const button = $('results').querySelectorAll('button')[event.state.result];
       if (button) {
