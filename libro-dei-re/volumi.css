@@ -1,0 +1,58 @@
+.volume-document {
+  color: #382414;
+  background: #fffaf0;
+  font: 1.05rem/1.65 Georgia, serif;
+}
+.volume-header, .volume-main {
+  width: min(100% - 2rem, 52rem);
+  margin-inline: auto;
+}
+.volume-header {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+  border-bottom: 1px solid #857157;
+}
+.volume-main { padding: clamp(1.2rem, 5vw, 3rem) 0 3rem; }
+.volume-main h1 {
+  font-size: clamp(2rem, 6vw, 3.2rem);
+  line-height: 1.13;
+  margin: 0;
+}
+.volume-note { background: #f6eedc; border-left: 4px solid #762b21; padding: 1rem; }
+.volume-links, .volume-home-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .55rem;
+}
+.volume-home-links { padding: 0; list-style: none; }
+.volume-header a, .volume-links a, .volume-home-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .3rem .6rem;
+}
+.volume-links a, .volume-home-links a { border: 1px solid #857157; }
+.volume-document a { color: #762b21; }
+.volume-document .skip:not(:focus) { clip-path: inset(50%); }
+.volume-document :focus-visible { outline: 3px solid #174b6a; outline-offset: 3px; }
+.volume-chapters {
+  columns: 2 17rem;
+  column-gap: 2rem;
+  padding-inline-start: 1.5rem;
+}
+.volume-chapters li { break-inside: avoid; padding-block: .35rem; }
+.volume-chapters span { white-space: nowrap; }
+.volume-page { border-top: 1px solid #857157; padding: 1rem 0 1.4rem; }
+.volume-page:target { background: #f6eedc; }
+.volume-page-reference { margin: 0 0 .65rem; font-size: .94rem; }
+.volume-transcript { white-space: pre-wrap; overflow-wrap: anywhere; }
+.volume-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
